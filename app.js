@@ -939,13 +939,22 @@ const GAMES = [
 const STORAGE_KEYS = {
   favorites: "quietArcade.favorites.v1",
   theme: "quietArcade.theme.v1",
+  visited: "quietArcade.visited.v1",
+  stats: "quietArcade.stats.v1",
 };
+
+// Standard CSS reference pixel conversion: 96 px = 1 inch, 1152 px = 1 foot
+const PX_PER_INCH = 96;
+const PX_PER_FOOT = PX_PER_INCH * 12;
 
 const state = {
   query: "",
   category: "All",
+  visitFilter: "all", // "all" | "unvisited" | "visited"
   favoritesOnly: false,
   favorites: loadFavorites(),
+  visited: loadVisited(), // { [url]: { count: number, lastVisited: number } }
+  stats: loadStats(), // { secondsWasted, mousePx, scrollPx, clicks }
 };
 
 function loadFavorites() {
@@ -963,6 +972,49 @@ function saveFavorites() {
     localStorage.setItem(STORAGE_KEYS.favorites, JSON.stringify([...state.favorites]));
   } catch {
     // Ignore storage quota or private-mode errors silently
+  }
+}
+
+function loadVisited() {
+  try {
+    const raw = localStorage.getItem(STORAGE_KEYS.visited);
+    const parsed = raw ? JSON.parse(raw) : {};
+    return parsed && typeof parsed === "object" && !Array.isArray(parsed) ? parsed : {};
+  } catch {
+    return {};
+  }
+}
+
+function saveVisited() {
+  try {
+    localStorage.setItem(STORAGE_KEYS.visited, JSON.stringify(state.visited));
+  } catch {
+    // Ignore storage errors
+  }
+}
+
+function loadStats() {
+  const defaults = { secondsWasted: 0, mousePx: 0, scrollPx: 0, clicks: 0 };
+  try {
+    const raw = localStorage.getItem(STORAGE_KEYS.stats);
+    if (!raw) return defaults;
+    const parsed = JSON.parse(raw);
+    return {
+      secondsWasted: Number(parsed.secondsWasted) || 0,
+      mousePx: Number(parsed.mousePx) || 0,
+      scrollPx: Number(parsed.scrollPx) || 0,
+      clicks: Number(parsed.clicks) || 0,
+    };
+  } catch {
+    return defaults;
+  }
+}
+
+function saveStats() {
+  try {
+    localStorage.setItem(STORAGE_KEYS.stats, JSON.stringify(state.stats));
+  } catch {
+    // Ignore storage errors
   }
 }
 
@@ -1001,16 +1053,27 @@ const els = {
   favoritesToggle: document.getElementById("favorites-toggle"),
   favoritesCount: document.getElementById("favorites-count"),
   surpriseBtn: document.getElementById("surprise-btn"),
+  bigBoredBtn: document.getElementById("big-bored-btn"),
+  lastLaunched: document.getElementById("last-launched"),
   themeToggle: document.getElementById("theme-toggle"),
   emptyState: document.getElementById("empty-state"),
   emptyTitle: document.getElementById("empty-title"),
   emptyMessage: document.getElementById("empty-message"),
   resetFiltersBtn: document.getElementById("reset-filters-btn"),
+  resetStatsBtn: document.getElementById("reset-stats-btn"),
   toast: document.getElementById("toast"),
+  statTime: document.getElementById("stat-time"),
+  statTimeSub: document.getElementById("stat-time-sub"),
+  statMouse: document.getElementById("stat-mouse"),
+  statMouseSub: document.getElementById("stat-mouse-sub"),
+  statVisited: document.getElementById("stat-visited"),
+  statVisitedBar: document.getElementById("stat-visited-bar"),
+  statClicks: document.getElementById("stat-clicks"),
+  statScroll: document.getElementById("stat-scroll"),
 };
 
 // ============================================================================
-// Helpers
+// Helpers & Telemetry Formatting
 // ============================================================================
 
 function getDomain(url) {
@@ -1021,11 +1084,75 @@ function getDomain(url) {
   }
 }
 
+function isVisited(url) {
+  return Boolean(state.visited[url] && state.visited[url].count > 0);
+}
+
+function getVisitedCount() {
+  return GAMES.reduce((sum, g) => sum + (isVisited(g.url) ? 1 : 0), 0);
+}
+
+function formatDuration(totalSeconds) {
+  const s = Math.floor(totalSeconds);
+  const hrs = Math.floor(s / 3600);
+  const mins = Math.floor((s % 3600) / 60);
+  const secs = s % 60;
+
+  if (hrs > 0) return `${hrs}h ${mins}m ${secs}s`;
+  if (mins > 0) return `${mins}m ${secs}s`;
+  return `${secs}s`;
+}
+
+function getTimeFlavor(totalSeconds) {
+  if (totalSeconds < 30) return "Just getting cozy";
+  if (totalSeconds < 120) return "Officially procrastinating";
+  if (totalSeconds < 300) return "A nice little breather";
+  if (totalSeconds < 900) return "Certified chill session";
+  if (totalSeconds < 1800) return "Deep in the quiet zone";
+  if (totalSeconds < 3600) return "Half an hour well wasted";
+  return "Master of peaceful distraction";
+}
+
+function formatMouseDistance(px) {
+  const feet = px / PX_PER_FOOT;
+  const inches = px / PX_PER_INCH;
+
+  let main;
+  if (feet >= 5280) {
+    main = `${(feet / 5280).toFixed(2)} mi`;
+  } else {
+    main = `${feet.toFixed(1)} ft`;
+  }
+
+  let sub;
+  if (feet < 1) {
+    sub = `${Math.round(inches)} inches so far`;
+  } else if (feet < 6) {
+    sub = `≈ ${(feet / 1).toFixed(1)} rulers`;
+  } else if (feet < 30) {
+    sub = `≈ ${(feet / 6).toFixed(1)} park benches`;
+  } else if (feet < 300) {
+    sub = `≈ ${(feet / 15).toFixed(1)} compact cars`;
+  } else if (feet < 5280) {
+    sub = `≈ ${(feet / 300).toFixed(2)} football fields`;
+  } else {
+    sub = `${Math.round(feet).toLocaleString()} feet total`;
+  }
+
+  return { main, sub };
+}
+
 function getFilteredGames() {
   const q = state.query.trim().toLowerCase();
 
   return GAMES.filter((game) => {
     if (state.favoritesOnly && !state.favorites.has(game.url)) {
+      return false;
+    }
+    if (state.visitFilter === "visited" && !isVisited(game.url)) {
+      return false;
+    }
+    if (state.visitFilter === "unvisited" && isVisited(game.url)) {
       return false;
     }
     if (state.category !== "All" && game.category !== state.category) {
@@ -1048,12 +1175,35 @@ function showToast(message) {
   clearTimeout(toastTimer);
   toastTimer = setTimeout(() => {
     els.toast.hidden = true;
-  }, 3200);
+  }, 3400);
 }
 
 // ============================================================================
 // Rendering
 // ============================================================================
+
+function renderStats() {
+  // Time wasted
+  els.statTime.textContent = formatDuration(state.stats.secondsWasted);
+  els.statTimeSub.textContent = getTimeFlavor(state.stats.secondsWasted);
+
+  // Mouse traveled
+  const mouse = formatMouseDistance(state.stats.mousePx);
+  els.statMouse.textContent = mouse.main;
+  els.statMouseSub.textContent = mouse.sub;
+
+  // Games visited
+  const visitedCount = getVisitedCount();
+  const pct = GAMES.length > 0 ? Math.round((visitedCount / GAMES.length) * 100) : 0;
+  els.statVisited.textContent = `${visitedCount} / ${GAMES.length}`;
+  els.statVisitedBar.style.width = `${pct}%`;
+
+  // Clicks & scrolls
+  const clickWord = state.stats.clicks === 1 ? "click" : "clicks";
+  els.statClicks.textContent = `${state.stats.clicks.toLocaleString()} ${clickWord}`;
+  const scrollFeet = state.stats.scrollPx / PX_PER_FOOT;
+  els.statScroll.textContent = `${scrollFeet.toFixed(1)} ft scrolled`;
+}
 
 function renderCategoryPills() {
   const fragment = document.createDocumentFragment();
@@ -1082,18 +1232,38 @@ function updateFavoritesUI() {
   }
 }
 
+function updateVisitFilterUI() {
+  for (const chip of document.querySelectorAll(".visit-chip")) {
+    chip.setAttribute("aria-pressed", String(chip.dataset.visitFilter === state.visitFilter));
+  }
+}
+
 function createGameCard(game) {
   const isFav = state.favorites.has(game.url);
+  const visitInfo = state.visited[game.url];
+  const visited = Boolean(visitInfo && visitInfo.count > 0);
 
   const card = document.createElement("article");
-  card.className = "game-card";
+  card.className = visited ? "game-card is-visited" : "game-card";
+  card.dataset.url = game.url;
 
   const top = document.createElement("div");
   top.className = "card-top";
 
+  const badges = document.createElement("div");
+  badges.className = "card-badges";
+
   const badge = document.createElement("span");
   badge.className = "category-badge";
   badge.textContent = game.category;
+  badges.appendChild(badge);
+
+  if (visited) {
+    const vBadge = document.createElement("span");
+    vBadge.className = "visited-badge";
+    vBadge.textContent = visitInfo.count > 1 ? `✓ Visited ×${visitInfo.count}` : "✓ Visited";
+    badges.appendChild(vBadge);
+  }
 
   const favBtn = document.createElement("button");
   favBtn.type = "button";
@@ -1107,7 +1277,7 @@ function createGameCard(game) {
   favBtn.title = isFav ? "Remove from favorites" : "Save to favorites";
   favBtn.textContent = isFav ? "♥" : "♡";
 
-  top.append(badge, favBtn);
+  top.append(badges, favBtn);
 
   const title = document.createElement("h2");
   title.className = "card-title";
@@ -1127,9 +1297,10 @@ function createGameCard(game) {
   const link = document.createElement("a");
   link.className = "play-link";
   link.href = game.url;
+  link.dataset.url = game.url;
   link.target = "_blank";
   link.rel = "noopener noreferrer";
-  link.textContent = "Play Now ↗";
+  link.textContent = visited ? "Play Again ↗" : "Play Now ↗";
 
   footer.append(domain, link);
   card.append(top, title, desc, footer);
@@ -1145,12 +1316,13 @@ function renderGames() {
   els.liveCounter.textContent = `Showing ${count} ad-free calm ${noun}`;
   els.clearSearch.hidden = state.query.length === 0;
 
-  // Update active pill state
   for (const pill of els.categoryPills.querySelectorAll(".pill")) {
     pill.setAttribute("aria-pressed", String(pill.dataset.category === state.category));
   }
 
   updateFavoritesUI();
+  updateVisitFilterUI();
+  renderStats();
 
   if (count === 0) {
     els.gamesGrid.innerHTML = "";
@@ -1160,6 +1332,14 @@ function renderGames() {
       els.emptyTitle.textContent = "No favorites saved yet";
       els.emptyMessage.textContent =
         "Tap the heart icon on any game card to keep your favorite calm escapes right here.";
+    } else if (state.visitFilter === "visited" && getVisitedCount() === 0) {
+      els.emptyTitle.textContent = "You haven't visited any games yet";
+      els.emptyMessage.textContent =
+        "Press the Bored Button above or click any game card to start exploring.";
+    } else if (state.visitFilter === "unvisited" && getVisitedCount() === GAMES.length) {
+      els.emptyTitle.textContent = "You've visited every single game!";
+      els.emptyMessage.textContent =
+        "Impressive calm exploration. Switch back to All to revisit your favorites.";
     } else {
       els.emptyTitle.textContent = "No matching games found";
       els.emptyMessage.textContent =
@@ -1178,8 +1358,19 @@ function renderGames() {
 }
 
 // ============================================================================
-// Event Handlers
+// Actions & Tracking
 // ============================================================================
+
+function markVisited(game) {
+  const prev = state.visited[game.url];
+  state.visited[game.url] = {
+    count: (prev ? prev.count : 0) + 1,
+    lastVisited: Date.now(),
+  };
+  saveVisited();
+  els.lastLaunched.textContent = `Last visited: ${game.title} (${game.category})`;
+  renderGames();
+}
 
 function toggleFavorite(url, buttonEl) {
   const wasFav = state.favorites.has(url);
@@ -1204,20 +1395,137 @@ function toggleFavorite(url, buttonEl) {
 function resetFilters() {
   state.query = "";
   state.category = "All";
+  state.visitFilter = "all";
   state.favoritesOnly = false;
   els.searchInput.value = "";
   renderGames();
 }
 
-function openSurpriseGame() {
-  const pool = getFilteredGames();
-  const list = pool.length > 0 ? pool : GAMES;
-  const pick = list[Math.floor(Math.random() * list.length)];
+function launchBoredButton() {
+  // Prefer games in the current filtered view; prioritize unvisited ones first
+  const currentPool = getFilteredGames();
+  const pool = currentPool.length > 0 ? currentPool : GAMES;
+  const unvisited = pool.filter((g) => !isVisited(g.url));
+  const candidates = unvisited.length > 0 ? unvisited : pool;
 
+  const pick = candidates[Math.floor(Math.random() * candidates.length)];
   if (!pick) return;
+
   window.open(pick.url, "_blank", "noopener,noreferrer");
-  showToast(`Opening "${pick.title}" — enjoy your quiet break.`);
+  markVisited(pick);
+
+  const suffix = unvisited.length > 0 ? "" : " (revisiting a favorite!)";
+  showToast(`Launching "${pick.title}"${suffix}`);
 }
+
+function resetStatsAndHistory() {
+  const ok = window.confirm(
+    "Reset your visited history, time wasted, mouse distance, and click counters?"
+  );
+  if (!ok) return;
+
+  state.visited = {};
+  state.stats = { secondsWasted: 0, mousePx: 0, scrollPx: 0, clicks: 0 };
+  saveVisited();
+  saveStats();
+  els.lastLaunched.textContent = "Prioritizes unvisited games so every click feels fresh.";
+  renderGames();
+  showToast("Stats and visited history reset.");
+}
+
+// ============================================================================
+// Live Telemetry (Time Wasted, Mouse Distance in Feet, Scrolls, Clicks)
+// ============================================================================
+
+function startTelemetry() {
+  let lastMouseX = null;
+  let lastMouseY = null;
+  let lastScrollY = window.scrollY;
+  let lastTick = Date.now();
+  let dirty = false;
+
+  // Track mouse / pointer travel distance
+  window.addEventListener(
+    "pointermove",
+    (e) => {
+      if (lastMouseX !== null && lastMouseY !== null) {
+        const dx = e.clientX - lastMouseX;
+        const dy = e.clientY - lastMouseY;
+        const dist = Math.hypot(dx, dy);
+        // Ignore giant jumps from window re-entry
+        if (dist > 0 && dist < 400) {
+          state.stats.mousePx += dist;
+          dirty = true;
+        }
+      }
+      lastMouseX = e.clientX;
+      lastMouseY = e.clientY;
+    },
+    { passive: true }
+  );
+
+  window.addEventListener("pointerleave", () => {
+    lastMouseX = null;
+    lastMouseY = null;
+  });
+
+  // Track scroll distance
+  window.addEventListener(
+    "scroll",
+    () => {
+      const currentY = window.scrollY;
+      const delta = Math.abs(currentY - lastScrollY);
+      if (delta > 0 && delta < 3000) {
+        state.stats.scrollPx += delta;
+        dirty = true;
+      }
+      lastScrollY = currentY;
+    },
+    { passive: true }
+  );
+
+  // Track clicks
+  document.addEventListener(
+    "click",
+    () => {
+      state.stats.clicks += 1;
+      dirty = true;
+      renderStats();
+    },
+    { passive: true }
+  );
+
+  // Tick time wasted every second (also counts time spent away in a launched game tab, capped at 2h per return)
+  setInterval(() => {
+    const now = Date.now();
+    const elapsedSec = Math.round((now - lastTick) / 1000);
+    lastTick = now;
+
+    if (elapsedSec > 0) {
+      const clamped = Math.min(elapsedSec, 7200);
+      state.stats.secondsWasted += clamped;
+      dirty = true;
+    }
+
+    renderStats();
+  }, 1000);
+
+  // Persist stats periodically (every 3s) and on page hide
+  setInterval(() => {
+    if (dirty) {
+      saveStats();
+      dirty = false;
+    }
+  }, 3000);
+
+  window.addEventListener("pagehide", () => {
+    if (dirty) saveStats();
+  });
+}
+
+// ============================================================================
+// Event Handlers
+// ============================================================================
 
 function bindEvents() {
   els.searchInput.addEventListener("input", (e) => {
@@ -1239,6 +1547,13 @@ function bindEvents() {
     renderGames();
   });
 
+  for (const chip of document.querySelectorAll(".visit-chip")) {
+    chip.addEventListener("click", () => {
+      state.visitFilter = chip.dataset.visitFilter;
+      renderGames();
+    });
+  }
+
   els.favoritesToggle.addEventListener("click", () => {
     state.favoritesOnly = !state.favoritesOnly;
     renderGames();
@@ -1246,12 +1561,22 @@ function bindEvents() {
 
   els.gamesGrid.addEventListener("click", (e) => {
     const favBtn = e.target.closest(".fav-btn");
-    if (!favBtn) return;
-    toggleFavorite(favBtn.dataset.url, favBtn);
+    if (favBtn) {
+      toggleFavorite(favBtn.dataset.url, favBtn);
+      return;
+    }
+
+    const playLink = e.target.closest(".play-link");
+    if (playLink) {
+      const game = GAMES.find((g) => g.url === playLink.dataset.url);
+      if (game) markVisited(game);
+    }
   });
 
-  els.surpriseBtn.addEventListener("click", openSurpriseGame);
+  els.surpriseBtn.addEventListener("click", launchBoredButton);
+  els.bigBoredBtn.addEventListener("click", launchBoredButton);
   els.resetFiltersBtn.addEventListener("click", resetFilters);
+  els.resetStatsBtn.addEventListener("click", resetStatsAndHistory);
 
   els.themeToggle.addEventListener("click", () => {
     const current = document.documentElement.getAttribute("data-theme");
@@ -1279,3 +1604,4 @@ applyTheme(loadTheme());
 renderCategoryPills();
 bindEvents();
 renderGames();
+startTelemetry();

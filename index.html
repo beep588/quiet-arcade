@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="A calm, ad-free directory of 120+ relaxing, zero-stress browser games and interactive web toys." />
-  <title>Quiet Arcade — 120+ Ad-Free Calm Browser Games &amp; Web Toys</title>
+  <meta name="description" content="A calm, ad-free Bored Button &amp; curated directory of 148 relaxing, zero-stress browser games and interactive web toys." />
+  <title>Quiet Arcade — Calm Bored Button &amp; 148 Ad-Free Web Toys</title>
   <link rel="stylesheet" href="styles.css" />
   <script src="app.js" defer></script>
 </head>
@@ -16,14 +16,14 @@
           <span class="brand-mark" aria-hidden="true">✦</span>
           <div>
             <h1 class="brand-title">Quiet Arcade</h1>
-            <p class="brand-subtitle">Curated ad-free, zero-stress browser games &amp; cozy web toys</p>
+            <p class="brand-subtitle">The calm bored button · 148 ad-free browser games &amp; cozy web toys</p>
           </div>
         </div>
 
         <div class="header-actions">
-          <button type="button" id="surprise-btn" class="btn btn-accent" title="Open a random game from the current view">
+          <button type="button" id="surprise-btn" class="btn btn-accent" title="Launch a random unvisited calm game">
             <span aria-hidden="true">🎲</span>
-            <span>Surprise Me!</span>
+            <span>Bored Button</span>
           </button>
 
           <button type="button" id="favorites-toggle" class="btn btn-ghost" aria-pressed="false" title="Show only your saved favorites">
@@ -55,9 +55,16 @@
           <button type="button" id="clear-search" class="clear-search" aria-label="Clear search" hidden>×</button>
         </div>
 
-        <p id="live-counter" class="live-counter" role="status" aria-live="polite">
-          Showing 0 ad-free calm games
-        </p>
+        <div class="status-controls">
+          <div class="visit-filter-group" role="group" aria-label="Filter by visited status">
+            <button type="button" class="visit-chip" data-visit-filter="all" aria-pressed="true">All</button>
+            <button type="button" class="visit-chip" data-visit-filter="unvisited" aria-pressed="false">Unvisited</button>
+            <button type="button" class="visit-chip" data-visit-filter="visited" aria-pressed="false">Visited</button>
+          </div>
+          <p id="live-counter" class="live-counter" role="status" aria-live="polite">
+            Showing 0 ad-free calm games
+          </p>
+        </div>
       </div>
 
       <nav class="category-bar" id="category-pills" aria-label="Filter by category">
@@ -65,6 +72,52 @@
       </nav>
     </div>
   </header>
+
+  <section class="bored-hero" aria-label="Bored Button and session stats">
+    <div class="bored-hero-inner">
+      <div class="bored-cta-box">
+        <p class="bored-kicker">Feeling bored? Press the button for a quiet escape.</p>
+        <button type="button" id="big-bored-btn" class="big-bored-btn">
+          <span class="big-bored-pulse" aria-hidden="true"></span>
+          <span class="big-bored-label">I'm Bored — Take Me Somewhere Calm ↗</span>
+        </button>
+        <p id="last-launched" class="last-launched">Prioritizes unvisited games so every click feels fresh.</p>
+      </div>
+
+      <div class="stats-ribbon" aria-label="Your quiet procrastination stats">
+        <div class="stat-tile">
+          <span class="stat-label">Time Peacefully Wasted</span>
+          <strong id="stat-time" class="stat-value">0s</strong>
+          <span id="stat-time-sub" class="stat-sub">Just getting started</span>
+        </div>
+
+        <div class="stat-tile">
+          <span class="stat-label">Mouse Traveled</span>
+          <strong id="stat-mouse" class="stat-value">0.0 ft</strong>
+          <span id="stat-mouse-sub" class="stat-sub">0 inches so far</span>
+        </div>
+
+        <div class="stat-tile">
+          <span class="stat-label">Games Visited</span>
+          <strong id="stat-visited" class="stat-value">0 / 148</strong>
+          <div class="stat-progress" aria-hidden="true">
+            <div id="stat-visited-bar" class="stat-progress-fill" style="width: 0%"></div>
+          </div>
+        </div>
+
+        <div class="stat-tile">
+          <span class="stat-label">Clicks &amp; Scrolls</span>
+          <strong id="stat-clicks" class="stat-value">0 clicks</strong>
+          <span id="stat-scroll" class="stat-sub">0.0 ft scrolled</span>
+        </div>
+      </div>
+
+      <div class="stats-footer">
+        <span class="stats-note">All stats &amp; visited badges stay 100% private in your browser's local storage.</span>
+        <button type="button" id="reset-stats-btn" class="btn-link">Reset stats &amp; history</button>
+      </div>
+    </div>
+  </section>
 
   <main class="main-content">
     <section id="games-grid" class="games-grid" aria-label="Curated calm games directory">
