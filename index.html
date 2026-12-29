@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="A calm, ad-free directory of 120+ relaxing, zero-stress browser games and interactive web toys." />
+  <title>Quiet Arcade — 120+ Ad-Free Calm Browser Games &amp; Web Toys</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="header-inner">
+      <div class="brand-row">
+        <div class="brand">
+          <span class="brand-mark" aria-hidden="true">✦</span>
+          <div>
+            <h1 class="brand-title">Quiet Arcade</h1>
+            <p class="brand-subtitle">Curated ad-free, zero-stress browser games &amp; cozy web toys</p>
+          </div>
+        </div>
+
+        <div class="header-actions">
+          <button type="button" id="surprise-btn" class="btn btn-accent" title="Open a random game from the current view">
+            <span aria-hidden="true">🎲</span>
+            <span>Surprise Me!</span>
+          </button>
+
+          <button type="button" id="favorites-toggle" class="btn btn-ghost" aria-pressed="false" title="Show only your saved favorites">
+            <span class="fav-icon" aria-hidden="true">♡</span>
+            <span>Favorites</span>
+            <span id="favorites-count" class="count-badge">0</span>
+          </button>
+
+          <button type="button" id="theme-toggle" class="btn btn-icon" aria-label="Toggle color theme" title="Switch between Dark Slate and Soft Sage theme">
+            <span id="theme-icon" aria-hidden="true">☾</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="controls-row">
+        <div class="search-wrap">
+          <svg class="search-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <input
+            type="search"
+            id="search-input"
+            class="search-input"
+            placeholder="Search by title, mood, or category… (press /)"
+            autocomplete="off"
+            aria-label="Search games by title, category, or description"
+          />
+          <button type="button" id="clear-search" class="clear-search" aria-label="Clear search" hidden>×</button>
+        </div>
+
+        <p id="live-counter" class="live-counter" role="status" aria-live="polite">
+          Showing 0 ad-free calm games
+        </p>
+      </div>
+
+      <nav class="category-bar" id="category-pills" aria-label="Filter by category">
+        <!-- Category pills rendered dynamically from app.js -->
+      </nav>
+    </div>
+  </header>
+
+  <main class="main-content">
+    <section id="games-grid" class="games-grid" aria-label="Curated calm games directory">
+      <!-- Game cards rendered dynamically from app.js -->
+    </section>
+
+    <section id="empty-state" class="empty-state" hidden>
+      <div class="empty-icon" aria-hidden="true">🌿</div>
+      <h2 id="empty-title">No matching games found</h2>
+      <p id="empty-message">Try a different keyword or clear your active filters to return to the full quiet collection.</p>
+      <button type="button" id="reset-filters-btn" class="btn btn-accent">Reset Filters</button>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>
+      Zero ads · Zero trackers · Zero autoplay · Built for calm browsing.
+      <a href="#top" class="back-to-top">Back to top ↑</a>
+    </p>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>
