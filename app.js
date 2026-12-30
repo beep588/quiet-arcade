@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Quiet Arcade — Curated Directory of 905 Free Calm Browser Games & Toys
+   Quiet Arcade — Curated Directory of 920 Free Calm Browser Games & Toys
    Edit the GAMES array below to easily add, update, or remove entries.
    ========================================================================== */
 
@@ -1715,6 +1715,100 @@ const GAMES = [
     url: "https://www.google.com/doodles/icc-champions-trophy-2017-begins",
     category: "Classic Chill",
     description: "Lighthearted one-button backyard cricket featuring charming snails and crickets.",
+  },
+
+  // --------------------------------------------------------------------------
+  // AIRPLANE & FLIGHT GAMES (15)
+  // --------------------------------------------------------------------------
+  {
+    title: "GeoFS Flight Simulator",
+    url: "https://www.geo-fs.com/",
+    category: "Nature & Space",
+    description: "Free 3D multiplayer browser flight simulator with real satellite scenery and dozens of aircraft.",
+  },
+  {
+    title: "Fly.Pieter.com",
+    url: "https://fly.pieter.com/",
+    category: "Classic Chill",
+    description: "Instant zero-install 3D multiplayer airplane flight sandbox soaring over scenic islands.",
+  },
+  {
+    title: "SKY FLIGHT",
+    url: "https://weichenglin.itch.io/sky-flight",
+    category: "Nature & Space",
+    description: "Pilot a full-scale airliner across an expansive 800 km open world right in your browser.",
+  },
+  {
+    title: "VIPER 11 (Jet Sim)",
+    url: "https://apekshik.itch.io/viper-11",
+    category: "Classic Chill",
+    description: "Free browser jet simulator where you fly modern fighters like the F-16 and F-35C.",
+  },
+  {
+    title: "The Aviator",
+    url: "https://tympanus.net/Tutorials/TheAviator/",
+    category: "Classic Chill",
+    description: "Charming stylized 3D biplane game gliding smoothly above a rotating pastel planet.",
+  },
+  {
+    title: "Paper Planes World",
+    url: "https://paperplanes.world/",
+    category: "Sandboxes & Toys",
+    description: "Fold a virtual paper airplane, toss it around the globe, and catch planes from strangers.",
+  },
+  {
+    title: "Paper Flight",
+    url: "https://paperflight.io/",
+    category: "Classic Chill",
+    description: "Relaxed browser gliding game where you steer a paper airplane through breezy skies.",
+  },
+  {
+    title: "OpenScope (ATC Simulator)",
+    url: "https://www.openscope.co/",
+    category: "Logic & Word",
+    description: "Open-source, ad-free realistic air traffic control simulator playable right in your browser.",
+  },
+  {
+    title: "ATC-SIM",
+    url: "https://atc-sim.com/",
+    category: "Logic & Word",
+    description: "Free browser air traffic control game where you guide arriving airplanes safely to runways.",
+  },
+  {
+    title: "Airline Club",
+    url: "https://www.airline-club.com/",
+    category: "Cozy Builders",
+    description: "Free, ad-free open-source airline management tycoon where you build global flight routes.",
+  },
+  {
+    title: "Airmash",
+    url: "https://airmash.online/",
+    category: "Classic Chill",
+    description: "Fast, free open-source 2D multiplayer airplane arcade game with smooth controls.",
+  },
+  {
+    title: "Wings.io",
+    url: "https://wings.io/",
+    category: "Classic Chill",
+    description: "Classic free browser 2D stunt-flying and dogfight airplane arena game.",
+  },
+  {
+    title: "War Brokers",
+    url: "https://warbrokers.io/",
+    category: "Classic Chill",
+    description: "Free 3D browser action game featuring flyable fighter jets, helicopters, and open maps.",
+  },
+  {
+    title: "Helicopter Game",
+    url: "https://www.helicoptergame.net/",
+    category: "Classic Chill",
+    description: "The timeless one-button cave-flying helicopter arcade classic.",
+  },
+  {
+    title: "ADS-B Exchange Live Radar",
+    url: "https://globe.adsbexchange.com/",
+    category: "Nature & Space",
+    description: "Ad-free real-time global radar map tracking live airplanes gliding across the sky right now.",
   },
 
   // --------------------------------------------------------------------------
