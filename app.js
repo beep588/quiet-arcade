@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Quiet Arcade — Curated Directory of 233 Ad-Free Calm Browser Games & Toys
+   Quiet Arcade — Curated Directory of 275 Ad-Free Calm Browser Games & Toys
    Edit the GAMES array below to easily add, update, or remove entries.
    ========================================================================== */
 
@@ -209,6 +209,30 @@ const GAMES = [
     url: "https://orama-interactive.github.io/Pixelorama/",
     category: "Cozy Builders",
     description: "Free, open-source browser pixel-art studio for peaceful sprite and tile sketching.",
+  },
+  {
+    title: "Windows 93",
+    url: "https://www.windows93.net/",
+    category: "Cozy Builders",
+    description: "Surreal, playful retro desktop parody packed with harmless tiny apps and Easter eggs.",
+  },
+  {
+    title: "98.js (Windows 98)",
+    url: "https://98.js.org/",
+    category: "Cozy Builders",
+    description: "Cozy browser recreation of a classic Windows 98 desktop complete with Paint and Solitaire.",
+  },
+  {
+    title: "Infinite Mac",
+    url: "https://infinitemac.org/",
+    category: "Cozy Builders",
+    description: "Boot up nostalgic classic Macintosh desktops right in your browser with zero setup.",
+  },
+  {
+    title: "Internet Artifacts (Neal.fun)",
+    url: "https://neal.fun/internet-artifacts/",
+    category: "Cozy Builders",
+    description: "Stroll through a charming, interactive museum of early web milestones and curiosities.",
   },
 
   // --------------------------------------------------------------------------
@@ -722,6 +746,138 @@ const GAMES = [
     category: "Sandboxes & Toys",
     description: "Playful, minimalist toy for sculpting smooth organic SVG blobs.",
   },
+  {
+    title: "Pointer Pointer",
+    url: "https://pointerpointer.com/",
+    category: "Sandboxes & Toys",
+    description: "Hold your cursor anywhere and a delightfully uncanny photo appears pointing right at it.",
+  },
+  {
+    title: "Cat Bounce",
+    url: "https://cat-bounce.com/",
+    category: "Sandboxes & Toys",
+    description: "Toss weightless, cheerfully bouncing cats around a serene, physics-driven screen.",
+  },
+  {
+    title: "Eel Slap",
+    url: "https://eelslap.com/",
+    category: "Sandboxes & Toys",
+    description: "Slide your pointer gently back and forth in one of the internet's classic silly micro-toys.",
+  },
+  {
+    title: "Hacker Typer",
+    url: "https://hackertyper.net/",
+    category: "Sandboxes & Toys",
+    description: "Mash any keys effortlessly to look like a movie hacker writing rapid-fire green code.",
+  },
+  {
+    title: "The Useless Web",
+    url: "https://theuselessweb.com/",
+    category: "Sandboxes & Toys",
+    description: "The iconic one-button portal to wonderfully weird, single-purpose corners of the web.",
+  },
+  {
+    title: "Oimo Physics Water",
+    url: "https://oimo.io/works/water/",
+    category: "Sandboxes & Toys",
+    description: "Stir and splash a silky 3D tank of shimmering virtual water droplets.",
+  },
+  {
+    title: "Oimo Physics Gallery",
+    url: "https://oimo.io/works/",
+    category: "Sandboxes & Toys",
+    description: "Playful showcase of tactile, bouncy 3D WebGL physics experiments.",
+  },
+  {
+    title: "Jelly Mario",
+    url: "https://jellymar.io/",
+    category: "Sandboxes & Toys",
+    description: "Wobble hilariously through a soft, squishy jelly-physics remix of World 1-1.",
+  },
+  {
+    title: "Zoomquilt 2",
+    url: "https://zoomquilt2.com/",
+    category: "Sandboxes & Toys",
+    description: "Drift forever through a dreamy second chapter of the infinitely zooming painted world.",
+  },
+  {
+    title: "Arkadia Zoomquilt",
+    url: "https://arkadia.xyz/",
+    category: "Sandboxes & Toys",
+    description: "Float endlessly through a psychedelic, hand-painted botanical forest zoom.",
+  },
+  {
+    title: "Powder Game (Dan-Ball)",
+    url: "https://dan-ball.jp/en/javagame/dust/",
+    category: "Sandboxes & Toys",
+    description: "Classic falling-powder physics playground where water, wind, seeds, and sparks mingle.",
+  },
+  {
+    title: "Mondrian & Me",
+    url: "https://mondrianandme.com/",
+    category: "Sandboxes & Toys",
+    description: "Click to slice a crisp canvas into soothing primary-colored Piet Mondrian compositions.",
+  },
+  {
+    title: "Long Doge Challenge",
+    url: "https://longdogechallenge.com/",
+    category: "Sandboxes & Toys",
+    description: "Scroll peacefully downward to see how wonderfully tall a single smiling doge can grow.",
+  },
+  {
+    title: "Paper Toilet",
+    url: "https://papertoilet.com/",
+    category: "Sandboxes & Toys",
+    description: "A delightfully pointless, oddly satisfying roll of virtual paper you can unwind forever.",
+  },
+  {
+    title: "Corndog on Corndog",
+    url: "https://corndogoncorndog.com/",
+    category: "Sandboxes & Toys",
+    description: "Hypnotic, silly retro cascade of tumbling corndogs with zero stress.",
+  },
+  {
+    title: "Checkbox Race",
+    url: "https://checkboxrace.com/",
+    category: "Sandboxes & Toys",
+    description: "A minimalist, playful micro-game about clicking a row of tiny browser checkboxes.",
+  },
+  {
+    title: "One Million Checkboxes",
+    url: "https://onemillioncheckboxes.com/",
+    category: "Sandboxes & Toys",
+    description: "Check and uncheck boxes in real time on a giant shared wall of one million checkboxes.",
+  },
+  {
+    title: "WebNeko",
+    url: "https://webneko.net/",
+    category: "Sandboxes & Toys",
+    description: "Let a tiny pixel kitten playfully chase your cursor and nap whenever you pause.",
+  },
+  {
+    title: "Spend Bill Gates' Money",
+    url: "https://neal.fun/spend/",
+    category: "Sandboxes & Toys",
+    description: "Window-shop wildly from hamburgers to cruise ships to see how far a fortune stretches.",
+  },
+  {
+    title: "Draw Logos From Memory",
+    url: "https://neal.fun/logos-from-memory/",
+    category: "Sandboxes & Toys",
+    description: "A lighthearted doodle challenge testing how well you actually remember famous logos.",
+  },
+  {
+    title: "Shadertoy",
+    url: "https://www.shadertoy.com/",
+    category: "Sandboxes & Toys",
+    description: "Browse thousands of mesmerizing, community-crafted real-time WebGL visual art shaders.",
+  },
+  {
+    title: "Dwitter",
+    url: "https://www.dwitter.net/",
+    category: "Sandboxes & Toys",
+    description: "Hypnotic micro-demos of generative visual art written in just 140 characters of code.",
+  },
 
   // --------------------------------------------------------------------------
   // NATURE & SPACE (19)
@@ -900,6 +1056,24 @@ const GAMES = [
     category: "Nature & Space",
     description: "Watch glowing mathematical river currents swirl across a serene dark canvas.",
   },
+  {
+    title: "Driven Listen",
+    url: "https://drivenlisten.com/",
+    category: "Nature & Space",
+    description: "Cruise peacefully through scenic streets around the world while listening to local radio.",
+  },
+  {
+    title: "Earth Reviews (Neal.fun)",
+    url: "https://neal.fun/earth-reviews/",
+    category: "Nature & Space",
+    description: "Read witty, whimsical star ratings for everyday wonders like rain, trees, and gravity.",
+  },
+  {
+    title: "Universe Forecast (Neal.fun)",
+    url: "https://neal.fun/universe-forecast/",
+    category: "Nature & Space",
+    description: "Scroll calmly forward through billions of years into the quiet future of the cosmos.",
+  },
 
   // --------------------------------------------------------------------------
   // LOGIC & WORD (18)
@@ -1071,6 +1245,18 @@ const GAMES = [
     url: "https://neal.fun/password-game/",
     category: "Logic & Word",
     description: "Hilarious, wildly creative logic puzzle where your password rules keep evolving.",
+  },
+  {
+    title: "Who Was Alive?",
+    url: "https://neal.fun/who-was-alive/",
+    category: "Logic & Word",
+    description: "Pick any year in history and discover which fascinating figures walked the Earth together.",
+  },
+  {
+    title: "Gnoosic",
+    url: "https://www.gnoosic.com/",
+    category: "Logic & Word",
+    description: "Type three bands you love and let a quiet little music oracle suggest a new favorite.",
   },
 
   // --------------------------------------------------------------------------
@@ -1280,6 +1466,54 @@ const GAMES = [
     category: "Ambient Audio",
     description: "Simple, ad-free soundboard for blending rain, cafe chatter, fireplace, and wind.",
   },
+  {
+    title: "Bongo Cat",
+    url: "https://bongo.cat/",
+    category: "Ambient Audio",
+    description: "Tap your keyboard to help an adorable cartoon cat play bongos, piano, and marimba.",
+  },
+  {
+    title: "Poolsuite FM",
+    url: "https://poolsuite.net/",
+    category: "Ambient Audio",
+    description: "Sun-drenched retro summer radio wrapped in a charming vintage Mac interface.",
+  },
+  {
+    title: "SomaFM",
+    url: "https://somafm.com/",
+    category: "Ambient Audio",
+    description: "Listener-supported, completely commercial-free internet radio for ambient, groove, and chill.",
+  },
+  {
+    title: "Radio Swiss Jazz",
+    url: "https://www.radioswissjazz.ch/en",
+    category: "Ambient Audio",
+    description: "Smooth, ad-free 24/7 Swiss jazz radio perfect for quiet evenings or slow mornings.",
+  },
+  {
+    title: "Lofi Girl",
+    url: "https://lofigirl.com/",
+    category: "Ambient Audio",
+    description: "Cozy beats to relax and study to from the beloved illustrated lo-fi sanctuary.",
+  },
+  {
+    title: "Ambient Chaos (Neal.fun)",
+    url: "https://neal.fun/ambient-chaos/",
+    category: "Ambient Audio",
+    description: "Mix soothing rain and wind with hilariously unexpected ambient sounds at your own pace.",
+  },
+  {
+    title: "Music-Map",
+    url: "https://www.music-map.com/",
+    category: "Ambient Audio",
+    description: "Drift across a calm constellation of related artists to discover new favorite sounds.",
+  },
+  {
+    title: "Every Noise at Once",
+    url: "https://everynoise.com/",
+    category: "Ambient Audio",
+    description: "Explore an enormous, clickable galaxy of thousands of musical genres with instant previews.",
+  },
 
   // --------------------------------------------------------------------------
   // CLASSIC CHILL (18)
@@ -1440,6 +1674,42 @@ const GAMES = [
     category: "Classic Chill",
     description: "Ultra-lightweight, ad-free block-stacking with a peaceful, endless Practice Mode.",
   },
+  {
+    title: "Google Doodle Champion Island",
+    url: "https://www.google.com/doodles/doodle-champion-island-games-begin",
+    category: "Classic Chill",
+    description: "Charming 16-bit RPG island packed with cozy sports mini-games and whimsical side quests.",
+  },
+  {
+    title: "Google Magic Cat Academy",
+    url: "https://www.google.com/doodles/halloween-2016",
+    category: "Classic Chill",
+    description: "Draw simple spells with your mouse as an adorable witch cat shooing away friendly ghosts.",
+  },
+  {
+    title: "Google Garden Gnomes",
+    url: "https://www.google.com/doodles/celebrating-garden-gnomes",
+    category: "Classic Chill",
+    description: "Launch cheerful clay garden gnomes across a sunny meadow to plant trails of blooming flowers.",
+  },
+  {
+    title: "Google Pangolin Love",
+    url: "https://www.google.com/doodles/valentines-day-2017-day-1",
+    category: "Classic Chill",
+    description: "Roll gently through colorful landscapes as a sweet pangolin baking cakes and making music.",
+  },
+  {
+    title: "Google Pac-Man Doodle",
+    url: "https://www.google.com/doodles/30th-anniversary-of-pac-man",
+    category: "Classic Chill",
+    description: "Play the classic retro maze game right inside an ad-free Google Doodle tribute.",
+  },
+  {
+    title: "Google Doodle Cricket",
+    url: "https://www.google.com/doodles/icc-champions-trophy-2017-begins",
+    category: "Classic Chill",
+    description: "Lighthearted one-button backyard cricket featuring charming snails and crickets.",
+  },
 ];
 
 // ============================================================================
@@ -1456,6 +1726,13 @@ const STORAGE_KEYS = {
 // Standard CSS reference pixel conversion: 96 px = 1 inch, 1152 px = 1 foot
 const PX_PER_INCH = 96;
 const PX_PER_FOOT = PX_PER_INCH * 12;
+
+const THEMES = [
+  { id: "dark", icon: "☾", name: "Dark Slate" },
+  { id: "sage", icon: "☀", name: "Soft Sage" },
+  { id: "indigo", icon: "✦", name: "Midnight Indigo" },
+  { id: "espresso", icon: "☕", name: "Warm Espresso" },
+];
 
 const MILESTONES = [
   {
@@ -1508,6 +1785,20 @@ const MILESTONES = [
     check: (ctx) => ctx.stats.scrollPx / PX_PER_FOOT >= 50,
   },
   {
+    id: "popper",
+    icon: "🫧",
+    label: "Bubble Popper",
+    hint: "Pop 20 bubbles",
+    check: (ctx) => ctx.stats.bubblesPopped >= 20,
+  },
+  {
+    id: "spinner",
+    icon: "🎡",
+    label: "Lucky Spinner",
+    hint: "Spin the picker 3 times",
+    check: (ctx) => ctx.stats.spins >= 3,
+  },
+  {
     id: "curator",
     icon: "♥",
     label: "Curator",
@@ -1523,9 +1814,11 @@ const state = {
   sortMode: "curated", // "curated" | "unvisited-first" | "az" | "shuffled"
   shuffledOrder: null,
   favoritesOnly: false,
+  trailEnabled: false,
+  sfxEnabled: false,
   favorites: loadFavorites(),
   visited: loadVisited(), // { [url]: { count: number, lastVisited: number } }
-  stats: loadStats(), // { secondsWasted, mousePx, scrollPx, clicks }
+  stats: loadStats(), // { secondsWasted, mousePx, scrollPx, clicks, bubblesPopped, spins, streakDays, lastActiveDate }
   unlockedMilestones: new Set(),
 };
 
@@ -1565,17 +1858,53 @@ function saveVisited() {
   }
 }
 
+function getTodayKey() {
+  const now = new Date();
+  return `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, "0")}-${String(
+    now.getDate()
+  ).padStart(2, "0")}`;
+}
+
+function getYesterdayKey() {
+  const d = new Date();
+  d.setDate(d.getDate() - 1);
+  return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(
+    d.getDate()
+  ).padStart(2, "0")}`;
+}
+
 function loadStats() {
-  const defaults = { secondsWasted: 0, mousePx: 0, scrollPx: 0, clicks: 0 };
+  const today = getTodayKey();
+  const defaults = {
+    secondsWasted: 0,
+    mousePx: 0,
+    scrollPx: 0,
+    clicks: 0,
+    bubblesPopped: 0,
+    spins: 0,
+    streakDays: 1,
+    lastActiveDate: today,
+  };
   try {
     const raw = localStorage.getItem(STORAGE_KEYS.stats);
     if (!raw) return defaults;
     const parsed = JSON.parse(raw);
+
+    let streakDays = Number(parsed.streakDays) || 1;
+    const lastDate = typeof parsed.lastActiveDate === "string" ? parsed.lastActiveDate : today;
+    if (lastDate !== today) {
+      streakDays = lastDate === getYesterdayKey() ? streakDays + 1 : 1;
+    }
+
     return {
       secondsWasted: Number(parsed.secondsWasted) || 0,
       mousePx: Number(parsed.mousePx) || 0,
       scrollPx: Number(parsed.scrollPx) || 0,
       clicks: Number(parsed.clicks) || 0,
+      bubblesPopped: Number(parsed.bubblesPopped) || 0,
+      spins: Number(parsed.spins) || 0,
+      streakDays,
+      lastActiveDate: today,
     };
   } catch {
     return defaults;
@@ -1593,22 +1922,53 @@ function saveStats() {
 function loadTheme() {
   try {
     const saved = localStorage.getItem(STORAGE_KEYS.theme);
-    return saved === "sage" ? "sage" : "dark";
+    return THEMES.some((t) => t.id === saved) ? saved : "dark";
   } catch {
     return "dark";
   }
 }
 
-function applyTheme(theme) {
-  document.documentElement.setAttribute("data-theme", theme);
+function applyTheme(themeId) {
+  const theme = THEMES.find((t) => t.id === themeId) || THEMES[0];
+  document.documentElement.setAttribute("data-theme", theme.id);
   const icon = document.getElementById("theme-icon");
   if (icon) {
-    icon.textContent = theme === "sage" ? "☀" : "☾";
+    icon.textContent = theme.icon;
   }
   try {
-    localStorage.setItem(STORAGE_KEYS.theme, theme);
+    localStorage.setItem(STORAGE_KEYS.theme, theme.id);
   } catch {
     // Ignore storage errors
+  }
+  return theme;
+}
+
+// ============================================================================
+// Optional Gentle Web Audio Chimes (Muted by default)
+// ============================================================================
+
+let audioCtx = null;
+function playTone(freq, duration = 0.08, type = "sine", volume = 0.05) {
+  if (!state.sfxEnabled) return;
+  try {
+    const AudioCtx = window.AudioContext || window.webkitAudioContext;
+    if (!AudioCtx) return;
+    if (!audioCtx) audioCtx = new AudioCtx();
+    if (audioCtx.state === "suspended") audioCtx.resume();
+
+    const osc = audioCtx.createOscillator();
+    const gain = audioCtx.createGain();
+    osc.type = type;
+    osc.frequency.setValueAtTime(freq, audioCtx.currentTime);
+    gain.gain.setValueAtTime(volume, audioCtx.currentTime);
+    gain.gain.exponentialRampToValueAtTime(0.0001, audioCtx.currentTime + duration);
+
+    osc.connect(gain);
+    gain.connect(audioCtx.destination);
+    osc.start();
+    osc.stop(audioCtx.currentTime + duration);
+  } catch {
+    // Ignore audio errors silently
   }
 }
 
@@ -1626,8 +1986,26 @@ const els = {
   favoritesCount: document.getElementById("favorites-count"),
   surpriseBtn: document.getElementById("surprise-btn"),
   bigBoredBtn: document.getElementById("big-bored-btn"),
+  spinBtn: document.getElementById("spin-btn"),
   lastLaunched: document.getElementById("last-launched"),
+  rouletteCard: document.getElementById("roulette-card"),
+  rouletteBadge: document.getElementById("roulette-badge"),
+  rouletteTitle: document.getElementById("roulette-title"),
+  rouletteDesc: document.getElementById("roulette-desc"),
+  roulettePlay: document.getElementById("roulette-play"),
+  rouletteAgain: document.getElementById("roulette-again"),
+  rouletteClose: document.getElementById("roulette-close"),
+  trailToggle: document.getElementById("trail-toggle"),
+  sfxToggle: document.getElementById("sfx-toggle"),
+  sfxIcon: document.getElementById("sfx-icon"),
   themeToggle: document.getElementById("theme-toggle"),
+  bubbleGrid: document.getElementById("bubble-grid"),
+  bubbleSheetCount: document.getElementById("bubble-sheet-count"),
+  breatheOrb: document.getElementById("breathe-orb"),
+  breathePhase: document.getElementById("breathe-phase"),
+  breatheCount: document.getElementById("breathe-count"),
+  funFact: document.getElementById("fun-fact"),
+  sparkleLayer: document.getElementById("sparkle-layer"),
   emptyState: document.getElementById("empty-state"),
   emptyTitle: document.getElementById("empty-title"),
   emptyMessage: document.getElementById("empty-message"),
@@ -1643,6 +2021,7 @@ const els = {
   statMouseSub: document.getElementById("stat-mouse-sub"),
   statVisited: document.getElementById("stat-visited"),
   statVisitedBar: document.getElementById("stat-visited-bar"),
+  statStreak: document.getElementById("stat-streak"),
   statClicks: document.getElementById("stat-clicks"),
   statScroll: document.getElementById("stat-scroll"),
 };
@@ -1779,19 +2158,43 @@ function renderStats() {
   els.statMouse.textContent = mouse.main;
   els.statMouseSub.textContent = mouse.sub;
 
-  // Games visited
+  // Games visited & streak
   const visitedCount = getVisitedCount();
   const pct = GAMES.length > 0 ? Math.round((visitedCount / GAMES.length) * 100) : 0;
   els.statVisited.textContent = `${visitedCount} / ${GAMES.length}`;
   els.statVisitedBar.style.width = `${pct}%`;
+  if (els.statStreak) {
+    els.statStreak.textContent = `🔥 ${state.stats.streakDays}d streak`;
+  }
 
-  // Clicks & scrolls
+  // Clicks, scrolls & pops
   const clickWord = state.stats.clicks === 1 ? "click" : "clicks";
   els.statClicks.textContent = `${state.stats.clicks.toLocaleString()} ${clickWord}`;
   const scrollFeet = state.stats.scrollPx / PX_PER_FOOT;
-  els.statScroll.textContent = `${scrollFeet.toFixed(1)} ft scrolled`;
+  const pops = state.stats.bubblesPopped;
+  els.statScroll.textContent = `${scrollFeet.toFixed(1)} ft scrolled · ${pops} ${pops === 1 ? "pop" : "pops"}`;
 
+  updateFunFact();
   renderMilestones(true);
+}
+
+function updateFunFact() {
+  if (!els.funFact) return;
+  const feet = state.stats.mousePx / PX_PER_FOOT;
+  const calories = (state.stats.clicks * 0.0014).toFixed(3);
+  const remaining = GAMES.length - getVisitedCount();
+  const facts = [
+    `Fun fact: you've burned ~${calories} kcal clicking.`,
+    feet >= 1
+      ? `Your mouse has traveled ${(feet * 30.48).toFixed(0)} cm across the screen.`
+      : `Move your mouse around — every inch counts!`,
+    remaining > 0
+      ? `${remaining} unvisited quiet gems still waiting to be discovered.`
+      : `You've explored every single game in Quiet Arcade!`,
+    `Tip: toggle ✨ Trail in the top bar for glowing cursor fireflies.`,
+  ];
+  const idx = Math.floor(state.stats.secondsWasted / 12) % facts.length;
+  els.funFact.textContent = facts[idx];
 }
 
 function renderMilestones(announceNew) {
@@ -1809,6 +2212,8 @@ function renderMilestones(announceNew) {
     if (unlocked && !state.unlockedMilestones.has(m.id)) {
       state.unlockedMilestones.add(m.id);
       if (announceNew) {
+        playTone(660, 0.14, "sine", 0.05);
+        setTimeout(() => playTone(880, 0.18, "sine", 0.05), 90);
         showToast(`Milestone unlocked: ${m.icon} ${m.label}`);
       }
     }
@@ -2033,37 +2438,221 @@ function shuffleGames() {
   state.sortMode = "shuffled";
   if (els.sortSelect) els.sortSelect.value = "curated";
   renderGames();
-  showToast("Shuffled all 233 games & toys.");
+  showToast(`Shuffled all ${GAMES.length} games & toys.`);
 }
 
-function launchBoredButton() {
-  // Prefer games in the current filtered view; prioritize unvisited ones first
+// ============================================================================
+// Sparkles, Roulette Picker, Bubble Wrap & Breathing Orb
+// ============================================================================
+
+const prefersReducedMotion = () =>
+  window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+function spawnSparkles(x, y, count = 8) {
+  if (!els.sparkleLayer || prefersReducedMotion()) return;
+  const glyphs = ["✦", "✧", "·", "⋆"];
+  for (let i = 0; i < count; i++) {
+    const el = document.createElement("span");
+    el.className = "sparkle-pop";
+    el.textContent = glyphs[i % glyphs.length];
+    const angle = (Math.PI * 2 * i) / count + Math.random() * 0.4;
+    const dist = 28 + Math.random() * 34;
+    el.style.left = `${x}px`;
+    el.style.top = `${y}px`;
+    el.style.setProperty("--tx", `${Math.cos(angle) * dist}px`);
+    el.style.setProperty("--ty", `${Math.sin(angle) * dist}px`);
+    els.sparkleLayer.appendChild(el);
+    setTimeout(() => el.remove(), 760);
+  }
+}
+
+let rouletteRunning = false;
+let currentRouletteGame = null;
+
+function pickCandidatePool() {
   const currentPool = getFilteredGames();
   const pool = currentPool.length > 0 ? currentPool : GAMES;
   const unvisited = pool.filter((g) => !isVisited(g.url));
-  const candidates = unvisited.length > 0 ? unvisited : pool;
+  return { candidates: unvisited.length > 0 ? unvisited : pool, hadUnvisited: unvisited.length > 0 };
+}
 
+function spinRoulette() {
+  if (rouletteRunning) return;
+  const { candidates } = pickCandidatePool();
+  if (candidates.length === 0) return;
+
+  rouletteRunning = true;
+  state.stats.spins += 1;
+  saveStats();
+
+  els.rouletteCard.hidden = false;
+  els.rouletteCard.classList.add("is-spinning");
+  els.roulettePlay.setAttribute("aria-disabled", "true");
+  els.roulettePlay.style.pointerEvents = "none";
+
+  const finalPick = candidates[Math.floor(Math.random() * candidates.length)];
+  const steps = prefersReducedMotion() ? 1 : 12;
+  let step = 0;
+
+  function tick() {
+    step += 1;
+    const isFinal = step >= steps;
+    const shown = isFinal
+      ? finalPick
+      : candidates[Math.floor(Math.random() * candidates.length)];
+
+    els.rouletteBadge.textContent = shown.category;
+    els.rouletteTitle.textContent = shown.title;
+    els.rouletteDesc.textContent = shown.description;
+    playTone(isFinal ? 740 : 340 + step * 24, isFinal ? 0.16 : 0.04, "triangle", 0.04);
+
+    if (isFinal) {
+      currentRouletteGame = finalPick;
+      els.rouletteCard.classList.remove("is-spinning");
+      els.roulettePlay.href = finalPick.url;
+      els.roulettePlay.removeAttribute("aria-disabled");
+      els.roulettePlay.style.pointerEvents = "";
+      rouletteRunning = false;
+
+      const rect = els.rouletteCard.getBoundingClientRect();
+      spawnSparkles(rect.left + rect.width / 2, rect.top + 24, 10);
+      renderStats();
+      return;
+    }
+
+    const delay = 55 + step * 16;
+    setTimeout(tick, delay);
+  }
+
+  tick();
+}
+
+// Endless Bubble Wrap
+const BUBBLE_COUNT = 20;
+let sheetPopped = 0;
+
+function buildBubbleSheet() {
+  if (!els.bubbleGrid) return;
+  sheetPopped = 0;
+  els.bubbleGrid.innerHTML = "";
+  const fragment = document.createDocumentFragment();
+  for (let i = 0; i < BUBBLE_COUNT; i++) {
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "bubble-btn";
+    btn.setAttribute("aria-label", `Pop bubble ${i + 1}`);
+    fragment.appendChild(btn);
+  }
+  els.bubbleGrid.appendChild(fragment);
+  if (els.bubbleSheetCount) {
+    els.bubbleSheetCount.textContent = `${state.stats.bubblesPopped} popped`;
+  }
+}
+
+function handleBubbleClick(e) {
+  const btn = e.target.closest(".bubble-btn");
+  if (!btn || btn.classList.contains("is-popped")) return;
+
+  btn.classList.add("is-popped");
+  btn.disabled = true;
+  sheetPopped += 1;
+  state.stats.bubblesPopped += 1;
+  saveStats();
+
+  // Gentle descending pop pitch
+  playTone(520 + Math.random() * 180, 0.055, "sine", 0.06);
+  const rect = btn.getBoundingClientRect();
+  spawnSparkles(rect.left + rect.width / 2, rect.top + rect.height / 2, 4);
+
+  if (els.bubbleSheetCount) {
+    els.bubbleSheetCount.textContent = `${state.stats.bubblesPopped} popped`;
+  }
+  renderStats();
+
+  if (sheetPopped >= BUBBLE_COUNT) {
+    playTone(820, 0.14, "sine", 0.05);
+    showToast("Fresh sheet of calm bubble wrap inflated! 🫧");
+    setTimeout(buildBubbleSheet, 420);
+  }
+}
+
+// 4-4-4-4 Box Breathing Orb
+let breatheTimer = null;
+const BREATHE_PHASES = [
+  { label: "Breathe In…", expand: true },
+  { label: "Hold…", expand: true },
+  { label: "Breathe Out…", expand: false },
+  { label: "Hold…", expand: false },
+];
+
+function startBreathingOrb() {
+  stopBreathingOrb();
+  let phaseIdx = 0;
+  let sec = 4;
+
+  function renderBreathe() {
+    const phase = BREATHE_PHASES[phaseIdx];
+    els.breathePhase.textContent = phase.label;
+    els.breatheCount.textContent = String(sec);
+    els.breatheOrb.classList.toggle("is-expanded", phase.expand);
+  }
+
+  renderBreathe();
+  breatheTimer = setInterval(() => {
+    sec -= 1;
+    if (sec <= 0) {
+      phaseIdx = (phaseIdx + 1) % BREATHE_PHASES.length;
+      sec = 4;
+    }
+    renderBreathe();
+  }, 1000);
+}
+
+function stopBreathingOrb() {
+  if (breatheTimer) {
+    clearInterval(breatheTimer);
+    breatheTimer = null;
+  }
+}
+
+function launchBoredButton(e) {
+  const { candidates, hadUnvisited } = pickCandidatePool();
   const pick = candidates[Math.floor(Math.random() * candidates.length)];
   if (!pick) return;
 
   window.open(pick.url, "_blank", "noopener,noreferrer");
   markVisited(pick);
+  playTone(620, 0.12, "triangle", 0.05);
 
-  const suffix = unvisited.length > 0 ? "" : " (revisiting a favorite!)";
+  if (e && typeof e.clientX === "number" && e.clientX > 0) {
+    spawnSparkles(e.clientX, e.clientY, 10);
+  }
+
+  const suffix = hadUnvisited ? "" : " (revisiting a favorite!)";
   showToast(`Launching "${pick.title}"${suffix}`);
 }
 
 function resetStatsAndHistory() {
   const ok = window.confirm(
-    "Reset your visited history, time wasted, mouse distance, and click counters?"
+    "Reset your visited history, time wasted, mouse distance, bubble pops, and click counters?"
   );
   if (!ok) return;
 
   state.visited = {};
-  state.stats = { secondsWasted: 0, mousePx: 0, scrollPx: 0, clicks: 0 };
+  state.stats = {
+    secondsWasted: 0,
+    mousePx: 0,
+    scrollPx: 0,
+    clicks: 0,
+    bubblesPopped: 0,
+    spins: 0,
+    streakDays: 1,
+    lastActiveDate: getTodayKey(),
+  };
   state.unlockedMilestones.clear();
   saveVisited();
   saveStats();
+  buildBubbleSheet();
   els.lastLaunched.innerHTML =
     'Prioritizes unvisited games so every click feels fresh. Tip: press <kbd>R</kbd> anytime.';
   renderGames();
@@ -2081,7 +2670,9 @@ function startTelemetry() {
   let lastTick = Date.now();
   let dirty = false;
 
-  // Track mouse / pointer travel distance
+  let lastTrailTime = 0;
+
+  // Track mouse / pointer travel distance + optional firefly cursor trail
   window.addEventListener(
     "pointermove",
     (e) => {
@@ -2097,6 +2688,19 @@ function startTelemetry() {
       }
       lastMouseX = e.clientX;
       lastMouseY = e.clientY;
+
+      if (state.trailEnabled && els.sparkleLayer && !prefersReducedMotion()) {
+        const now = performance.now();
+        if (now - lastTrailTime > 38) {
+          lastTrailTime = now;
+          const dot = document.createElement("span");
+          dot.className = "firefly-dot";
+          dot.style.left = `${e.clientX}px`;
+          dot.style.top = `${e.clientY}px`;
+          els.sparkleLayer.appendChild(dot);
+          setTimeout(() => dot.remove(), 700);
+        }
+      }
     },
     { passive: true }
   );
@@ -2212,6 +2816,66 @@ function bindEvents() {
 
   els.surpriseBtn.addEventListener("click", launchBoredButton);
   els.bigBoredBtn.addEventListener("click", launchBoredButton);
+  if (els.spinBtn) els.spinBtn.addEventListener("click", spinRoulette);
+  if (els.rouletteAgain) els.rouletteAgain.addEventListener("click", spinRoulette);
+  if (els.rouletteClose) {
+    els.rouletteClose.addEventListener("click", () => {
+      els.rouletteCard.hidden = true;
+    });
+  }
+  if (els.roulettePlay) {
+    els.roulettePlay.addEventListener("click", () => {
+      if (currentRouletteGame) markVisited(currentRouletteGame);
+    });
+  }
+
+  // Pocket Fidget Toy Tabs
+  for (const tab of document.querySelectorAll(".pocket-tab")) {
+    tab.addEventListener("click", () => {
+      const target = tab.dataset.toy;
+      const panel = document.getElementById(`toy-${target}`);
+      if (!panel) return;
+      const opening = panel.hidden;
+
+      // Close all panels first
+      for (const otherTab of document.querySelectorAll(".pocket-tab")) {
+        otherTab.setAttribute("aria-expanded", "false");
+      }
+      for (const otherPanel of document.querySelectorAll(".toy-panel")) {
+        otherPanel.hidden = true;
+      }
+      stopBreathingOrb();
+
+      if (opening) {
+        panel.hidden = false;
+        tab.setAttribute("aria-expanded", "true");
+        if (target === "breathe") startBreathingOrb();
+      }
+    });
+  }
+
+  if (els.bubbleGrid) {
+    els.bubbleGrid.addEventListener("click", handleBubbleClick);
+  }
+
+  if (els.trailToggle) {
+    els.trailToggle.addEventListener("click", () => {
+      state.trailEnabled = !state.trailEnabled;
+      els.trailToggle.setAttribute("aria-pressed", String(state.trailEnabled));
+      showToast(state.trailEnabled ? "Firefly cursor trail enabled ✨" : "Firefly cursor trail off");
+    });
+  }
+
+  if (els.sfxToggle) {
+    els.sfxToggle.addEventListener("click", () => {
+      state.sfxEnabled = !state.sfxEnabled;
+      els.sfxToggle.setAttribute("aria-pressed", String(state.sfxEnabled));
+      if (els.sfxIcon) els.sfxIcon.textContent = state.sfxEnabled ? "🔊" : "🔇";
+      if (state.sfxEnabled) playTone(580, 0.1, "sine", 0.05);
+      showToast(state.sfxEnabled ? "Gentle sound effects on 🔊" : "Sound effects muted 🔇");
+    });
+  }
+
   els.resetFiltersBtn.addEventListener("click", resetFilters);
   els.resetStatsBtn.addEventListener("click", resetStatsAndHistory);
 
@@ -2227,8 +2891,11 @@ function bindEvents() {
   }
 
   els.themeToggle.addEventListener("click", () => {
-    const current = document.documentElement.getAttribute("data-theme");
-    applyTheme(current === "sage" ? "dark" : "sage");
+    const current = document.documentElement.getAttribute("data-theme") || "dark";
+    const idx = THEMES.findIndex((t) => t.id === current);
+    const next = THEMES[(idx + 1) % THEMES.length];
+    const applied = applyTheme(next.id);
+    showToast(`Theme: ${applied.name} ${applied.icon}`);
   });
 
   // Press "/" to focus search, "R" to hit the Bored Button, "Escape" to clear search
@@ -2259,6 +2926,7 @@ function bindEvents() {
 
 applyTheme(loadTheme());
 renderCategoryPills();
+buildBubbleSheet();
 renderMilestones(false);
 bindEvents();
 renderGames();

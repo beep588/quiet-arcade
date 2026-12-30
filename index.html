@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="A calm, ad-free Bored Button &amp; curated directory of 230+ relaxing, zero-stress browser games and interactive web toys." />
-  <title>Quiet Arcade — Calm Bored Button &amp; 230+ Ad-Free Web Toys</title>
+  <meta name="description" content="A calm, ad-free Bored Button, pocket fidget toys, and curated directory of 278 relaxing, zero-stress browser games and interactive web toys." />
+  <title>Quiet Arcade — Calm Bored Button &amp; 278 Ad-Free Web Toys</title>
   <link rel="stylesheet" href="styles.css" />
   <script src="app.js" defer></script>
 </head>
@@ -16,12 +16,12 @@
           <span class="brand-mark" aria-hidden="true">✦</span>
           <div>
             <h1 class="brand-title">Quiet Arcade</h1>
-            <p class="brand-subtitle">The calm bored button · 233 ad-free browser games &amp; cozy web toys</p>
+            <p class="brand-subtitle">The calm bored button · 278 ad-free browser games &amp; cozy web toys</p>
           </div>
         </div>
 
         <div class="header-actions">
-          <button type="button" id="surprise-btn" class="btn btn-accent" title="Launch a random unvisited calm game">
+          <button type="button" id="surprise-btn" class="btn btn-accent" title="Launch a random unvisited calm game (shortcut: R)">
             <span aria-hidden="true">🎲</span>
             <span>Bored Button</span>
           </button>
@@ -32,7 +32,16 @@
             <span id="favorites-count" class="count-badge">0</span>
           </button>
 
-          <button type="button" id="theme-toggle" class="btn btn-icon" aria-label="Toggle color theme" title="Switch between Dark Slate and Soft Sage theme">
+          <button type="button" id="trail-toggle" class="btn btn-ghost" aria-pressed="false" title="Toggle glowing firefly cursor trail">
+            <span aria-hidden="true">✨</span>
+            <span>Trail</span>
+          </button>
+
+          <button type="button" id="sfx-toggle" class="btn btn-icon" aria-pressed="false" aria-label="Toggle gentle sound effects" title="Toggle gentle pop &amp; chime sounds (muted by default)">
+            <span id="sfx-icon" aria-hidden="true">🔇</span>
+          </button>
+
+          <button type="button" id="theme-toggle" class="btn btn-icon" aria-label="Cycle color theme" title="Cycle theme: Dark Slate · Soft Sage · Midnight Indigo · Warm Espresso">
             <span id="theme-icon" aria-hidden="true">☾</span>
           </button>
         </div>
@@ -84,15 +93,67 @@
     </div>
   </header>
 
-  <section class="bored-hero" aria-label="Bored Button and session stats">
+  <section class="bored-hero" aria-label="Bored Button, pocket toys, and session stats">
     <div class="bored-hero-inner">
       <div class="bored-cta-box">
-        <p class="bored-kicker">Feeling bored? Press the button for a quiet escape.</p>
-        <button type="button" id="big-bored-btn" class="big-bored-btn">
-          <span class="big-bored-pulse" aria-hidden="true"></span>
-          <span class="big-bored-label">I'm Bored — Take Me Somewhere Calm ↗</span>
-        </button>
+        <p class="bored-kicker">Feeling bored? Press the button for a quiet escape, or spin the picker.</p>
+        <div class="bored-btn-row">
+          <button type="button" id="big-bored-btn" class="big-bored-btn">
+            <span class="big-bored-pulse" aria-hidden="true"></span>
+            <span class="big-bored-label">I'm Bored — Take Me Somewhere Calm ↗</span>
+          </button>
+          <button type="button" id="spin-btn" class="btn btn-spin">
+            <span aria-hidden="true">🎡</span>
+            <span>Spin the Picker</span>
+          </button>
+        </div>
         <p id="last-launched" class="last-launched">Prioritizes unvisited games so every click feels fresh. Tip: press <kbd>R</kbd> anytime.</p>
+
+        <!-- Roulette Spotlight Card (appears when Spin the Picker is clicked) -->
+        <div id="roulette-card" class="roulette-card" hidden>
+          <div class="roulette-header">
+            <span id="roulette-badge" class="category-badge">Spinning…</span>
+            <button type="button" id="roulette-close" class="clear-inline" aria-label="Close picker">×</button>
+          </div>
+          <h2 id="roulette-title" class="roulette-title">Picking a quiet gem…</h2>
+          <p id="roulette-desc" class="roulette-desc"></p>
+          <div class="roulette-actions">
+            <a id="roulette-play" class="btn btn-accent" href="#" target="_blank" rel="noopener noreferrer">Play This One ↗</a>
+            <button type="button" id="roulette-again" class="btn">🎡 Spin Again</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Pocket Fidget Toys Bar -->
+      <div class="pocket-toys" aria-label="Built-in pocket fidget toys">
+        <div class="pocket-tabs">
+          <button type="button" class="pocket-tab" data-toy="bubbles" aria-expanded="false">
+            <span aria-hidden="true">🫧</span> Endless Bubble Wrap
+          </button>
+          <button type="button" class="pocket-tab" data-toy="breathe" aria-expanded="false">
+            <span aria-hidden="true">🌬️</span> 4-4-4-4 Breathing Orb
+          </button>
+          <span id="fun-fact" class="fun-fact" aria-live="polite"></span>
+        </div>
+
+        <div id="toy-bubbles" class="toy-panel" hidden>
+          <div class="toy-panel-head">
+            <span>Pop all 20 bubbles for a fresh sheet!</span>
+            <span id="bubble-sheet-count" class="toy-counter">0 popped</span>
+          </div>
+          <div id="bubble-grid" class="bubble-grid" role="group" aria-label="Bubble wrap sheet"></div>
+        </div>
+
+        <div id="toy-breathe" class="toy-panel toy-breathe-panel" hidden>
+          <div class="breathe-orb-wrap">
+            <div id="breathe-orb" class="breathe-orb"></div>
+            <div class="breathe-copy">
+              <strong id="breathe-phase">Breathe In…</strong>
+              <span id="breathe-count">4</span>
+            </div>
+          </div>
+          <p class="breathe-hint">Box breathing (4s in · 4s hold · 4s out · 4s hold) — a quiet 30-second reset.</p>
+        </div>
       </div>
 
       <div class="stats-ribbon" aria-label="Your quiet procrastination stats">
@@ -109,17 +170,20 @@
         </div>
 
         <div class="stat-tile">
-          <span class="stat-label">Games Visited</span>
-          <strong id="stat-visited" class="stat-value">0 / 233</strong>
+          <div class="stat-label-row">
+            <span class="stat-label">Games Visited</span>
+            <span id="stat-streak" class="streak-pill">🔥 1d streak</span>
+          </div>
+          <strong id="stat-visited" class="stat-value">0 / 278</strong>
           <div class="stat-progress" aria-hidden="true">
             <div id="stat-visited-bar" class="stat-progress-fill" style="width: 0%"></div>
           </div>
         </div>
 
         <div class="stat-tile">
-          <span class="stat-label">Clicks &amp; Scrolls</span>
+          <span class="stat-label">Clicks, Scrolls &amp; Pops</span>
           <strong id="stat-clicks" class="stat-value">0 clicks</strong>
-          <span id="stat-scroll" class="stat-sub">0.0 ft scrolled</span>
+          <span id="stat-scroll" class="stat-sub">0.0 ft scrolled · 0 pops</span>
         </div>
       </div>
 
@@ -128,7 +192,7 @@
       </div>
 
       <div class="stats-footer">
-        <span class="stats-note">All stats &amp; visited badges stay 100% private in your browser's local storage.</span>
+        <span class="stats-note">All stats, favorites &amp; visited badges stay 100% private in your browser's local storage.</span>
         <button type="button" id="reset-stats-btn" class="btn-link">Reset stats &amp; history</button>
       </div>
     </div>
@@ -155,5 +219,6 @@
   </footer>
 
   <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+  <div id="sparkle-layer" class="sparkle-layer" aria-hidden="true"></div>
 </body>
 </html>
