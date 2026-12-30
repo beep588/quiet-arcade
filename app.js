@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Quiet Arcade — Curated Directory of 120+ Ad-Free Calm Browser Games & Toys
+   Quiet Arcade — Curated Directory of 233 Ad-Free Calm Browser Games & Toys
    Edit the GAMES array below to easily add, update, or remove entries.
    ========================================================================== */
 
@@ -132,6 +132,84 @@ const GAMES = [
     category: "Cozy Builders",
     description: "Cozy yes-or-no kingdom management game featuring delightful hand-drawn visitors.",
   },
+  {
+    title: "One Page Dungeon",
+    url: "https://watabou.itch.io/one-page-dungeon",
+    category: "Cozy Builders",
+    description: "Generate intricate, hand-inked parchment dungeons with notes and secret doors.",
+  },
+  {
+    title: "Procgen Mansion",
+    url: "https://watabou.itch.io/procgen-mansion",
+    category: "Cozy Builders",
+    description: "Create charming 3D storybook manor houses with turrets, gables, and courtyards.",
+  },
+  {
+    title: "Neighbourhood Generator",
+    url: "https://watabou.itch.io/neighbourhood",
+    category: "Cozy Builders",
+    description: "Sketch peaceful, winding residential blocks and cozy neighborhood street plans.",
+  },
+  {
+    title: "Dwellings Generator",
+    url: "https://watabou.itch.io/dwellings",
+    category: "Cozy Builders",
+    description: "Generate architectural floorplans for cozy fantasy cottages, inns, and workshops.",
+  },
+  {
+    title: "Toy Town",
+    url: "https://watabou.itch.io/toy-town",
+    category: "Cozy Builders",
+    description: "Watch miniature pastel wooden towns assemble themselves into isometric dioramas.",
+  },
+  {
+    title: "Evolve Idle",
+    url: "https://pmotschmann.github.io/Evolve/",
+    category: "Cozy Builders",
+    description: "Open-source, ad-free incremental civilization builder that unfolds at a calm pace.",
+  },
+  {
+    title: "Antimatter Dimensions",
+    url: "https://ivark.github.io/AntimatterDimensions/",
+    category: "Cozy Builders",
+    description: "Classic open-source incremental sandbox with satisfying, unhurried mathematical growth.",
+  },
+  {
+    title: "Crank",
+    url: "https://faedine.com/games/crank/b39/",
+    category: "Cozy Builders",
+    description: "Atmospheric, minimalist incremental story game where you turn a quiet brass crank.",
+  },
+  {
+    title: "Spaceplan (Prototype)",
+    url: "https://jhollands.co.uk/spaceplan/",
+    category: "Cozy Builders",
+    description: "Cozy, witty minimalist idle game about orbiting a mysterious planet powered by potatoes.",
+  },
+  {
+    title: "Progress Knight",
+    url: "https://ihtasham42.github.io/progress-knight/",
+    category: "Cozy Builders",
+    description: "Clean, ad-free fantasy life incremental game with gentle pacing and quiet charm.",
+  },
+  {
+    title: "Dungeon Scrawl",
+    url: "https://app.dungeonscrawl.com/",
+    category: "Cozy Builders",
+    description: "Relaxing, crisp isometric and hand-drawn map sketching tool for tabletop worlds.",
+  },
+  {
+    title: "HexTML",
+    url: "https://hextml.playest.net/",
+    category: "Cozy Builders",
+    description: "Ad-free hex-map builder for painting cozy fantasy islands, forests, and kingdoms.",
+  },
+  {
+    title: "Pixelorama (Web)",
+    url: "https://orama-interactive.github.io/Pixelorama/",
+    category: "Cozy Builders",
+    description: "Free, open-source browser pixel-art studio for peaceful sprite and tile sketching.",
+  },
 
   // --------------------------------------------------------------------------
   // ZEN PUZZLES (20)
@@ -255,6 +333,78 @@ const GAMES = [
     url: "https://artsandculture.google.com/experiment/art-coloring-book/1QGsh6vSfAQBgQ",
     category: "Zen Puzzles",
     description: "Unwind by filling iconic museum artworks with your own soothing color palettes.",
+  },
+  {
+    title: "Tents",
+    url: "https://www.chiark.greenend.org.uk/~sgtatham/puzzles/js/tents.html",
+    category: "Zen Puzzles",
+    description: "Pitch cozy tents beside every tree on a quiet grid without letting any touch.",
+  },
+  {
+    title: "Loopy (Slitherlink)",
+    url: "https://www.chiark.greenend.org.uk/~sgtatham/puzzles/js/loopy.html",
+    category: "Zen Puzzles",
+    description: "Trace a single continuous, graceful loop around numbered grid clues.",
+  },
+  {
+    title: "Pattern (Nonograms)",
+    url: "https://www.chiark.greenend.org.uk/~sgtatham/puzzles/js/pattern.html",
+    category: "Zen Puzzles",
+    description: "Pure, ad-free picross puzzles where quiet logic reveals tiny pixel pictures.",
+  },
+  {
+    title: "Signpost",
+    url: "https://www.chiark.greenend.org.uk/~sgtatham/puzzles/js/signpost.html",
+    category: "Zen Puzzles",
+    description: "Follow gentle directional arrows to weave a numbered path across the whole board.",
+  },
+  {
+    title: "Towers (Skyscrapers)",
+    url: "https://www.chiark.greenend.org.uk/~sgtatham/puzzles/js/towers.html",
+    category: "Zen Puzzles",
+    description: "Arrange city blocks of different heights to match skyline visibility clues.",
+  },
+  {
+    title: "Tracks",
+    url: "https://www.chiark.greenend.org.uk/~sgtatham/puzzles/js/tracks.html",
+    category: "Zen Puzzles",
+    description: "Lay a peaceful railway line from station to station matching row and column counts.",
+  },
+  {
+    title: "Pearl (Masyu)",
+    url: "https://www.chiark.greenend.org.uk/~sgtatham/puzzles/js/pearl.html",
+    category: "Zen Puzzles",
+    description: "Thread a delicate loop through black and white pearls following elegant turn rules.",
+  },
+  {
+    title: "Palisade",
+    url: "https://www.chiark.greenend.org.uk/~sgtatham/puzzles/js/palisade.html",
+    category: "Zen Puzzles",
+    description: "Divide a serene grid into equal-sized garden plots using numbered fence clues.",
+  },
+  {
+    title: "Lights Out (Flip)",
+    url: "https://www.chiark.greenend.org.uk/~sgtatham/puzzles/js/flip.html",
+    category: "Zen Puzzles",
+    description: "Gently toggle glowing tiles until the entire board rests in calm uniformity.",
+  },
+  {
+    title: "2048 Cupcakes",
+    url: "https://0x0800.github.io/2048-CUPCAKES/",
+    category: "Zen Puzzles",
+    description: "Sweet, pastel-illustrated twist on 2048 where you merge adorable bakery treats.",
+  },
+  {
+    title: "Kolor",
+    url: "https://kolor.moro.es/",
+    category: "Zen Puzzles",
+    description: "Minimalist color-recognition puzzle with soft palettes and gentle pacing.",
+  },
+  {
+    title: "CSS Diner",
+    url: "https://flukeout.github.io/",
+    category: "Zen Puzzles",
+    description: "Charming, cozy tabletop puzzle game where you select plates, bentos, and apples.",
   },
 
   // --------------------------------------------------------------------------
@@ -446,6 +596,132 @@ const GAMES = [
     category: "Sandboxes & Toys",
     description: "Zoom infinitely into serene, luminous Mandelbrot fractals right in your browser.",
   },
+  {
+    title: "Paper (Neal.fun)",
+    url: "https://neal.fun/paper/",
+    category: "Sandboxes & Toys",
+    description: "Fold a virtual sheet of paper again and again until it reaches the edge of the universe.",
+  },
+  {
+    title: "Rocks (Neal.fun)",
+    url: "https://neal.fun/rocks/",
+    category: "Sandboxes & Toys",
+    description: "Stack smooth stones by a quiet shore in a minimalist balancing toy.",
+  },
+  {
+    title: "Asteroid Launcher",
+    url: "https://neal.fun/asteroid-launcher/",
+    category: "Sandboxes & Toys",
+    description: "Design custom asteroids and explore playful physics simulations on a world map.",
+  },
+  {
+    title: "Absurd Trolley Problems",
+    url: "https://neal.fun/absurd-trolley-problems/",
+    category: "Sandboxes & Toys",
+    description: "Lighthearted, quirky interactive philosophy toy full of witty scenarios.",
+  },
+  {
+    title: "Life Checklist",
+    url: "https://neal.fun/life-checklist/",
+    category: "Sandboxes & Toys",
+    description: "A gentle, reflective interactive checklist of life's small and big milestones.",
+  },
+  {
+    title: "AutoDraw",
+    url: "https://www.autodraw.com/",
+    category: "Sandboxes & Toys",
+    description: "Relaxed sketching canvas that gently suggests clean illustrations as you doodle.",
+  },
+  {
+    title: "Loopy (Nicky Case)",
+    url: "https://ncase.me/loopy/",
+    category: "Sandboxes & Toys",
+    description: "Sketch playful animated cause-and-effect loops and watch ideas ripple through your system.",
+  },
+  {
+    title: "Bouncy Balls",
+    url: "https://bouncyballs.org/",
+    category: "Sandboxes & Toys",
+    description: "Watch colorful physics spheres bounce softly in response to motion or room sound.",
+  },
+  {
+    title: "Double Pendulum",
+    url: "https://www.myphysicslab.com/pendulum/double-pendulum-en.html",
+    category: "Sandboxes & Toys",
+    description: "Hypnotic physics sandbox where you can drag and release swinging pendulums.",
+  },
+  {
+    title: "Wave on a String",
+    url: "https://phet.colorado.edu/sims/html/wave-on-a-string/latest/wave-on-a-string_en.html",
+    category: "Sandboxes & Toys",
+    description: "Pluck a gentle virtual string and watch smooth ripples glide in slow motion.",
+  },
+  {
+    title: "Pendulum Lab",
+    url: "https://phet.colorado.edu/sims/html/pendulum-lab/latest/pendulum-lab_en.html",
+    category: "Sandboxes & Toys",
+    description: "Swing hypnotic pendulums and adjust gravity smoothly from Earth to the Moon.",
+  },
+  {
+    title: "Gravity and Orbits",
+    url: "https://phet.colorado.edu/sims/html/gravity-and-orbits/latest/gravity-and-orbits_en.html",
+    category: "Sandboxes & Toys",
+    description: "Nudge planets, moons, and satellites into peaceful elliptical orbits.",
+  },
+  {
+    title: "Color Vision",
+    url: "https://phet.colorado.edu/sims/html/color-vision/latest/color-vision_en.html",
+    category: "Sandboxes & Toys",
+    description: "Blend soft red, green, and blue light beams in a tranquil optical toy.",
+  },
+  {
+    title: "Voronoi (Paper.js)",
+    url: "https://paperjs.org/examples/voronoi/",
+    category: "Sandboxes & Toys",
+    description: "Drag points across a clean canvas to watch crystalline Voronoi cells shift organically.",
+  },
+  {
+    title: "Chain (Paper.js)",
+    url: "https://paperjs.org/examples/chain/",
+    category: "Sandboxes & Toys",
+    description: "Guide a silky, responsive geometric ribbon smoothly across the screen with your cursor.",
+  },
+  {
+    title: "Meta Balls (Paper.js)",
+    url: "https://paperjs.org/examples/meta-balls/",
+    category: "Sandboxes & Toys",
+    description: "Watch glossy liquid droplets merge and stretch smoothly as you glide your pointer.",
+  },
+  {
+    title: "Excalidraw",
+    url: "https://excalidraw.com/",
+    category: "Sandboxes & Toys",
+    description: "Hand-drawn, ad-free virtual whiteboard for relaxed doodling and cozy diagramming.",
+  },
+  {
+    title: "Kleki Paint",
+    url: "https://kleki.com/",
+    category: "Sandboxes & Toys",
+    description: "Clean, ad-free browser painting studio with soft watercolor and blend brushes.",
+  },
+  {
+    title: "JS Paint",
+    url: "https://jspaint.app/",
+    category: "Sandboxes & Toys",
+    description: "Faithful, ad-free browser recreation of classic MS Paint for nostalgic, stress-free doodling.",
+  },
+  {
+    title: "Kid Pix (JS)",
+    url: "https://kidpix.app/",
+    category: "Sandboxes & Toys",
+    description: "Pure nostalgic joy: paint with stamps, rainbows, and playful classic brushes in your browser.",
+  },
+  {
+    title: "Blobmaker",
+    url: "https://www.blobmaker.app/",
+    category: "Sandboxes & Toys",
+    description: "Playful, minimalist toy for sculpting smooth organic SVG blobs.",
+  },
 
   // --------------------------------------------------------------------------
   // NATURE & SPACE (19)
@@ -564,6 +840,66 @@ const GAMES = [
     category: "Nature & Space",
     description: "Transform any mountain range on Earth into serene elevation ridgeline artwork.",
   },
+  {
+    title: "NASA's Eyes on Exoplanets",
+    url: "https://eyes.nasa.gov/apps/exo/",
+    category: "Nature & Space",
+    description: "Drift through newly discovered alien worlds and distant star systems in 3D.",
+  },
+  {
+    title: "NASA's Eyes on Earth",
+    url: "https://eyes.nasa.gov/apps/earth/",
+    category: "Nature & Space",
+    description: "Orbit a live 3D Earth and observe real-time clouds, oceans, and atmosphere data.",
+  },
+  {
+    title: "NASA's Eyes on Asteroids",
+    url: "https://eyes.nasa.gov/apps/asteroids/",
+    category: "Nature & Space",
+    description: "Explore the calm, glowing trajectories of comets and asteroids across our solar system.",
+  },
+  {
+    title: "The True Size Of",
+    url: "https://www.thetruesize.com/",
+    category: "Nature & Space",
+    description: "Drag countries smoothly across the globe to see how map projections stretch their size.",
+  },
+  {
+    title: "Antipodes Map",
+    url: "https://www.antipodesmap.com/",
+    category: "Nature & Space",
+    description: "Discover the exact opposite point on Earth beneath any spot you choose.",
+  },
+  {
+    title: "Ancient Earth Globe",
+    url: "https://dinosaurpictures.org/ancient-earth",
+    category: "Nature & Space",
+    description: "Spin a 3D Earth across 750 million years to watch continents drift and oceans form.",
+  },
+  {
+    title: "Bird Sounds",
+    url: "https://experiments.withgoogle.com/ai/bird-sounds/view/",
+    category: "Nature & Space",
+    description: "Glide across an interactive constellation of thousands of real bird calls sorted by pitch.",
+  },
+  {
+    title: "WorldWide Telescope",
+    url: "https://worldwidetelescope.org/webclient/",
+    category: "Nature & Space",
+    description: "Pan peacefully through real deep-space telescope imagery of galaxies and nebulae.",
+  },
+  {
+    title: "Map of GitHub",
+    url: "https://anvaka.github.io/map-of-github/",
+    category: "Nature & Space",
+    description: "Drift across an imaginary archipelago formed by hundreds of thousands of open-source projects.",
+  },
+  {
+    title: "Field Play",
+    url: "https://anvaka.github.io/fieldplay/",
+    category: "Nature & Space",
+    description: "Watch glowing mathematical river currents swirl across a serene dark canvas.",
+  },
 
   // --------------------------------------------------------------------------
   // LOGIC & WORD (18)
@@ -675,6 +1011,66 @@ const GAMES = [
     url: "https://ncase.me/anxiety/",
     category: "Logic & Word",
     description: "A compassionate, lighthearted interactive story about befriending your inner wolf.",
+  },
+  {
+    title: "Explorable Explanations",
+    url: "https://explorabl.es/",
+    category: "Logic & Word",
+    description: "Curated library of ad-free interactive essays and playful visual learning toys.",
+  },
+  {
+    title: "Hexagonal Grids Playground",
+    url: "https://www.redblobgames.com/grids/hexagons/",
+    category: "Logic & Word",
+    description: "Interactive playground of colorful hexagonal maps, paths, and soft geometric diagrams.",
+  },
+  {
+    title: "Seeing Theory",
+    url: "https://seeing-theory.brown.edu/",
+    category: "Logic & Word",
+    description: "Beautiful, tactile visual playground for exploring probability and statistics calmly.",
+  },
+  {
+    title: "Regex Crossword",
+    url: "https://regexcrossword.com/",
+    category: "Logic & Word",
+    description: "Clever, minimalist crossword puzzles solved with clean pattern matching.",
+  },
+  {
+    title: "Vim Adventures",
+    url: "https://vim-adventures.com/",
+    category: "Logic & Word",
+    description: "Cozy retro puzzle adventure where you explore a quiet world using keyboard navigation.",
+  },
+  {
+    title: "SQL Island",
+    url: "https://sql-island.informatik.uni-kl.de/",
+    category: "Logic & Word",
+    description: "Lighthearted text adventure where you explore an island using gentle SQL queries.",
+  },
+  {
+    title: "Absurdle",
+    url: "https://qntm.org/files/absurdle/absurdle.html",
+    category: "Logic & Word",
+    description: "Playful, ad-free adversarial twist on Wordle that shifts words as you guess.",
+  },
+  {
+    title: "Hexcodle",
+    url: "https://www.hexcodle.com/",
+    category: "Logic & Word",
+    description: "Cozy daily puzzle where you deduce a soft color's exact hex code.",
+  },
+  {
+    title: "Elevator Saga",
+    url: "https://play.elevatorsaga.com/",
+    category: "Logic & Word",
+    description: "Calm, minimalist logic puzzle about programming smooth elevator schedules.",
+  },
+  {
+    title: "The Password Game",
+    url: "https://neal.fun/password-game/",
+    category: "Logic & Word",
+    description: "Hilarious, wildly creative logic puzzle where your password rules keep evolving.",
   },
 
   // --------------------------------------------------------------------------
@@ -818,6 +1214,72 @@ const GAMES = [
     category: "Ambient Audio",
     description: "Tap a serene visual music composer inspired by abstract motion artist Oskar Fischinger.",
   },
+  {
+    title: "Rhythm (Chrome Music Lab)",
+    url: "https://musiclab.chromeexperiments.com/Rhythm/",
+    category: "Ambient Audio",
+    description: "Playful, cozy drum-pattern toy animated by friendly percussion characters.",
+  },
+  {
+    title: "Chords (Chrome Music Lab)",
+    url: "https://musiclab.chromeexperiments.com/Chords/",
+    category: "Ambient Audio",
+    description: "Tap soft piano keys to hear warm major and minor chords bloom visually.",
+  },
+  {
+    title: "Harmonics (Chrome Music Lab)",
+    url: "https://musiclab.chromeexperiments.com/Harmonics/",
+    category: "Ambient Audio",
+    description: "Pluck glowing harmonic strings to see and hear gentle musical overtones.",
+  },
+  {
+    title: "Oscillators (Chrome Music Lab)",
+    url: "https://musiclab.chromeexperiments.com/Oscillators/",
+    category: "Ambient Audio",
+    description: "Meet cute animated waveform characters and slide their pitch into smooth harmonies.",
+  },
+  {
+    title: "Clara Rockmore Theremin",
+    url: "https://www.google.com/doodles/clara-rockmores-105th-birthday",
+    category: "Ambient Audio",
+    description: "Glide your cursor across a virtual theremin to weave warm, ethereal melodies.",
+  },
+  {
+    title: "Mbira Doodle",
+    url: "https://www.google.com/doodles/celebrating-mbira",
+    category: "Ambient Audio",
+    description: "Pluck a soothing traditional Zimbabwean thumb piano right in your browser.",
+  },
+  {
+    title: "Sampulator",
+    url: "https://sampulator.com/",
+    category: "Ambient Audio",
+    description: "Minimalist keyboard beat-maker with warm lo-fi drums, chords, and vocal chops.",
+  },
+  {
+    title: "Webamp",
+    url: "https://webamp.org/",
+    category: "Ambient Audio",
+    description: "Nostalgic, ad-free browser recreation of classic Winamp with mesmerizing Milkdrop visuals.",
+  },
+  {
+    title: "Online Sequencer",
+    url: "https://onlinesequencer.net/",
+    category: "Ambient Audio",
+    description: "Clean, ad-free browser piano roll for sketching relaxing melodies and ambient loops.",
+  },
+  {
+    title: "Strudel REPL",
+    url: "https://strudel.cc/",
+    category: "Ambient Audio",
+    description: "Open-source live-coding music playground for weaving hypnotic, chill algorithmic loops.",
+  },
+  {
+    title: "Noises.online",
+    url: "https://noises.online/",
+    category: "Ambient Audio",
+    description: "Simple, ad-free soundboard for blending rain, cafe chatter, fireplace, and wind.",
+  },
 
   // --------------------------------------------------------------------------
   // CLASSIC CHILL (18)
@@ -930,6 +1392,54 @@ const GAMES = [
     category: "Classic Chill",
     description: "Ad-free interactive table of tangrams, geometric tiles, origami nets, and dominoes.",
   },
+  {
+    title: "Green Felt Forty Thieves",
+    url: "https://greenfelt.net/fortythieves",
+    category: "Classic Chill",
+    description: "Thoughtful two-deck solitaire with crisp cards and zero ads.",
+  },
+  {
+    title: "Green Felt Yukon",
+    url: "https://greenfelt.net/yukon",
+    category: "Classic Chill",
+    description: "Relaxed Klondike variation where you can move whole stacks of cards freely.",
+  },
+  {
+    title: "Green Felt Golf",
+    url: "https://greenfelt.net/golf",
+    category: "Classic Chill",
+    description: "Breezy, quick card-clearing solitaire with smooth animations and no ads.",
+  },
+  {
+    title: "Fifteen Puzzle",
+    url: "https://www.chiark.greenend.org.uk/~sgtatham/puzzles/js/fifteen.html",
+    category: "Classic Chill",
+    description: "The timeless 15-tile sliding puzzle in a clean, distraction-free browser frame.",
+  },
+  {
+    title: "Sixteen Puzzle",
+    url: "https://www.chiark.greenend.org.uk/~sgtatham/puzzles/js/sixteen.html",
+    category: "Classic Chill",
+    description: "Toroidal twist on the classic sliding puzzle where rows wrap gently around.",
+  },
+  {
+    title: "Inertia",
+    url: "https://www.chiark.greenend.org.uk/~sgtatham/puzzles/js/inertia.html",
+    category: "Classic Chill",
+    description: "Slide a glowing gem across an icy grid to collect treasures without rushing.",
+  },
+  {
+    title: "PICO-8 Edu",
+    url: "https://www.pico-8-edu.com/",
+    category: "Classic Chill",
+    description: "Play and tinker with cozy retro mini-games in a free browser fantasy console.",
+  },
+  {
+    title: "Jstris (Practice Mode)",
+    url: "https://jstris.jezevec10.com/",
+    category: "Classic Chill",
+    description: "Ultra-lightweight, ad-free block-stacking with a peaceful, endless Practice Mode.",
+  },
 ];
 
 // ============================================================================
@@ -947,14 +1457,76 @@ const STORAGE_KEYS = {
 const PX_PER_INCH = 96;
 const PX_PER_FOOT = PX_PER_INCH * 12;
 
+const MILESTONES = [
+  {
+    id: "first-escape",
+    icon: "🌱",
+    label: "First Escape",
+    hint: "Visit 1 game",
+    check: (ctx) => ctx.visitedCount >= 1,
+  },
+  {
+    id: "explorer",
+    icon: "🧭",
+    label: "Explorer",
+    hint: "Visit 10 games",
+    check: (ctx) => ctx.visitedCount >= 10,
+  },
+  {
+    id: "collector",
+    icon: "🗺️",
+    label: "Collector",
+    hint: "Visit 25 games",
+    check: (ctx) => ctx.visitedCount >= 25,
+  },
+  {
+    id: "breather",
+    icon: "☕",
+    label: "5-Min Breather",
+    hint: "Waste 5 minutes peacefully",
+    check: (ctx) => ctx.stats.secondsWasted >= 300,
+  },
+  {
+    id: "procrastinator",
+    icon: "🕰️",
+    label: "Zen Master",
+    hint: "Waste 30 minutes peacefully",
+    check: (ctx) => ctx.stats.secondsWasted >= 1800,
+  },
+  {
+    id: "wanderer",
+    icon: "🖱️",
+    label: "100-ft Wanderer",
+    hint: "Move mouse 100 feet",
+    check: (ctx) => ctx.stats.mousePx / PX_PER_FOOT >= 100,
+  },
+  {
+    id: "scroller",
+    icon: "📜",
+    label: "Deep Scroller",
+    hint: "Scroll 50 feet",
+    check: (ctx) => ctx.stats.scrollPx / PX_PER_FOOT >= 50,
+  },
+  {
+    id: "curator",
+    icon: "♥",
+    label: "Curator",
+    hint: "Save 5 favorites",
+    check: (ctx) => ctx.favoritesCount >= 5,
+  },
+];
+
 const state = {
   query: "",
   category: "All",
   visitFilter: "all", // "all" | "unvisited" | "visited"
+  sortMode: "curated", // "curated" | "unvisited-first" | "az" | "shuffled"
+  shuffledOrder: null,
   favoritesOnly: false,
   favorites: loadFavorites(),
   visited: loadVisited(), // { [url]: { count: number, lastVisited: number } }
   stats: loadStats(), // { secondsWasted, mousePx, scrollPx, clicks }
+  unlockedMilestones: new Set(),
 };
 
 function loadFavorites() {
@@ -1061,6 +1633,9 @@ const els = {
   emptyMessage: document.getElementById("empty-message"),
   resetFiltersBtn: document.getElementById("reset-filters-btn"),
   resetStatsBtn: document.getElementById("reset-stats-btn"),
+  sortSelect: document.getElementById("sort-select"),
+  shuffleBtn: document.getElementById("shuffle-btn"),
+  milestonesBar: document.getElementById("milestones-bar"),
   toast: document.getElementById("toast"),
   statTime: document.getElementById("stat-time"),
   statTimeSub: document.getElementById("stat-time-sub"),
@@ -1144,8 +1719,12 @@ function formatMouseDistance(px) {
 
 function getFilteredGames() {
   const q = state.query.trim().toLowerCase();
+  const baseList =
+    state.sortMode === "shuffled" && Array.isArray(state.shuffledOrder)
+      ? state.shuffledOrder
+      : GAMES;
 
-  return GAMES.filter((game) => {
+  const filtered = baseList.filter((game) => {
     if (state.favoritesOnly && !state.favorites.has(game.url)) {
       return false;
     }
@@ -1166,6 +1745,14 @@ function getFilteredGames() {
       game.description.toLowerCase().includes(q)
     );
   });
+
+  if (state.sortMode === "az") {
+    return [...filtered].sort((a, b) => a.title.localeCompare(b.title));
+  }
+  if (state.sortMode === "unvisited-first") {
+    return [...filtered].sort((a, b) => Number(isVisited(a.url)) - Number(isVisited(b.url)));
+  }
+  return filtered;
 }
 
 let toastTimer = null;
@@ -1203,6 +1790,38 @@ function renderStats() {
   els.statClicks.textContent = `${state.stats.clicks.toLocaleString()} ${clickWord}`;
   const scrollFeet = state.stats.scrollPx / PX_PER_FOOT;
   els.statScroll.textContent = `${scrollFeet.toFixed(1)} ft scrolled`;
+
+  renderMilestones(true);
+}
+
+function renderMilestones(announceNew) {
+  if (!els.milestonesBar) return;
+
+  const ctx = {
+    visitedCount: getVisitedCount(),
+    favoritesCount: state.favorites.size,
+    stats: state.stats,
+  };
+
+  const fragment = document.createDocumentFragment();
+  for (const m of MILESTONES) {
+    const unlocked = m.check(ctx);
+    if (unlocked && !state.unlockedMilestones.has(m.id)) {
+      state.unlockedMilestones.add(m.id);
+      if (announceNew) {
+        showToast(`Milestone unlocked: ${m.icon} ${m.label}`);
+      }
+    }
+
+    const pill = document.createElement("span");
+    pill.className = unlocked ? "milestone-pill is-unlocked" : "milestone-pill";
+    pill.title = unlocked ? `${m.label} — Unlocked (${m.hint})` : `Locked: ${m.hint}`;
+    pill.textContent = `${m.icon} ${m.label}`;
+    fragment.appendChild(pill);
+  }
+
+  els.milestonesBar.innerHTML = "";
+  els.milestonesBar.appendChild(fragment);
 }
 
 function renderCategoryPills() {
@@ -1396,9 +2015,25 @@ function resetFilters() {
   state.query = "";
   state.category = "All";
   state.visitFilter = "all";
+  state.sortMode = "curated";
+  state.shuffledOrder = null;
   state.favoritesOnly = false;
   els.searchInput.value = "";
+  if (els.sortSelect) els.sortSelect.value = "curated";
   renderGames();
+}
+
+function shuffleGames() {
+  const copy = [...GAMES];
+  for (let i = copy.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [copy[i], copy[j]] = [copy[j], copy[i]];
+  }
+  state.shuffledOrder = copy;
+  state.sortMode = "shuffled";
+  if (els.sortSelect) els.sortSelect.value = "curated";
+  renderGames();
+  showToast("Shuffled all 233 games & toys.");
 }
 
 function launchBoredButton() {
@@ -1426,9 +2061,11 @@ function resetStatsAndHistory() {
 
   state.visited = {};
   state.stats = { secondsWasted: 0, mousePx: 0, scrollPx: 0, clicks: 0 };
+  state.unlockedMilestones.clear();
   saveVisited();
   saveStats();
-  els.lastLaunched.textContent = "Prioritizes unvisited games so every click feels fresh.";
+  els.lastLaunched.innerHTML =
+    'Prioritizes unvisited games so every click feels fresh. Tip: press <kbd>R</kbd> anytime.';
   renderGames();
   showToast("Stats and visited history reset.");
 }
@@ -1578,16 +2215,36 @@ function bindEvents() {
   els.resetFiltersBtn.addEventListener("click", resetFilters);
   els.resetStatsBtn.addEventListener("click", resetStatsAndHistory);
 
+  if (els.sortSelect) {
+    els.sortSelect.addEventListener("change", (e) => {
+      state.sortMode = e.target.value;
+      renderGames();
+    });
+  }
+
+  if (els.shuffleBtn) {
+    els.shuffleBtn.addEventListener("click", shuffleGames);
+  }
+
   els.themeToggle.addEventListener("click", () => {
     const current = document.documentElement.getAttribute("data-theme");
     applyTheme(current === "sage" ? "dark" : "sage");
   });
 
-  // Press "/" anywhere outside an input to focus search; "Escape" to clear search
+  // Press "/" to focus search, "R" to hit the Bored Button, "Escape" to clear search
   document.addEventListener("keydown", (e) => {
-    if (e.key === "/" && document.activeElement !== els.searchInput && !e.ctrlKey && !e.metaKey) {
+    const inField =
+      document.activeElement === els.searchInput ||
+      document.activeElement?.tagName === "INPUT" ||
+      document.activeElement?.tagName === "TEXTAREA" ||
+      document.activeElement?.tagName === "SELECT";
+
+    if (e.key === "/" && !inField && !e.ctrlKey && !e.metaKey) {
       e.preventDefault();
       els.searchInput.focus();
+    } else if ((e.key === "r" || e.key === "R") && !inField && !e.ctrlKey && !e.metaKey && !e.altKey) {
+      e.preventDefault();
+      launchBoredButton();
     } else if (e.key === "Escape" && document.activeElement === els.searchInput && state.query) {
       state.query = "";
       els.searchInput.value = "";
@@ -1602,6 +2259,7 @@ function bindEvents() {
 
 applyTheme(loadTheme());
 renderCategoryPills();
+renderMilestones(false);
 bindEvents();
 renderGames();
 startTelemetry();

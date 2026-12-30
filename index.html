@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="A calm, ad-free Bored Button &amp; curated directory of 148 relaxing, zero-stress browser games and interactive web toys." />
-  <title>Quiet Arcade — Calm Bored Button &amp; 148 Ad-Free Web Toys</title>
+  <meta name="description" content="A calm, ad-free Bored Button &amp; curated directory of 230+ relaxing, zero-stress browser games and interactive web toys." />
+  <title>Quiet Arcade — Calm Bored Button &amp; 230+ Ad-Free Web Toys</title>
   <link rel="stylesheet" href="styles.css" />
   <script src="app.js" defer></script>
 </head>
@@ -16,7 +16,7 @@
           <span class="brand-mark" aria-hidden="true">✦</span>
           <div>
             <h1 class="brand-title">Quiet Arcade</h1>
-            <p class="brand-subtitle">The calm bored button · 148 ad-free browser games &amp; cozy web toys</p>
+            <p class="brand-subtitle">The calm bored button · 233 ad-free browser games &amp; cozy web toys</p>
           </div>
         </div>
 
@@ -61,6 +61,17 @@
             <button type="button" class="visit-chip" data-visit-filter="unvisited" aria-pressed="false">Unvisited</button>
             <button type="button" class="visit-chip" data-visit-filter="visited" aria-pressed="false">Visited</button>
           </div>
+          <div class="sort-controls">
+            <select id="sort-select" class="sort-select" aria-label="Sort games">
+              <option value="curated">Sort: Curated</option>
+              <option value="unvisited-first">Sort: Unvisited First</option>
+              <option value="az">Sort: A → Z</option>
+            </select>
+            <button type="button" id="shuffle-btn" class="btn btn-compact" title="Shuffle the order of games">
+              <span aria-hidden="true">🔀</span>
+              <span>Shuffle</span>
+            </button>
+          </div>
           <p id="live-counter" class="live-counter" role="status" aria-live="polite">
             Showing 0 ad-free calm games
           </p>
@@ -81,7 +92,7 @@
           <span class="big-bored-pulse" aria-hidden="true"></span>
           <span class="big-bored-label">I'm Bored — Take Me Somewhere Calm ↗</span>
         </button>
-        <p id="last-launched" class="last-launched">Prioritizes unvisited games so every click feels fresh.</p>
+        <p id="last-launched" class="last-launched">Prioritizes unvisited games so every click feels fresh. Tip: press <kbd>R</kbd> anytime.</p>
       </div>
 
       <div class="stats-ribbon" aria-label="Your quiet procrastination stats">
@@ -99,7 +110,7 @@
 
         <div class="stat-tile">
           <span class="stat-label">Games Visited</span>
-          <strong id="stat-visited" class="stat-value">0 / 148</strong>
+          <strong id="stat-visited" class="stat-value">0 / 233</strong>
           <div class="stat-progress" aria-hidden="true">
             <div id="stat-visited-bar" class="stat-progress-fill" style="width: 0%"></div>
           </div>
@@ -110,6 +121,10 @@
           <strong id="stat-clicks" class="stat-value">0 clicks</strong>
           <span id="stat-scroll" class="stat-sub">0.0 ft scrolled</span>
         </div>
+      </div>
+
+      <div class="milestones-bar" id="milestones-bar" aria-label="Quiet milestones">
+        <!-- Milestone badges rendered dynamically from app.js -->
       </div>
 
       <div class="stats-footer">
