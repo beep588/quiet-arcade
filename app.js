@@ -1897,8 +1897,9 @@ function loadStats() {
     }
 
     return {
-      secondsWasted: Number(parsed.secondsWasted) || 0,
-      mousePx: Number(parsed.mousePx) || 0,
+      // Restart session time and mouse travel fresh each time the page is opened
+      secondsWasted: 0,
+      mousePx: 0,
       scrollPx: Number(parsed.scrollPx) || 0,
       clicks: Number(parsed.clicks) || 0,
       bubblesPopped: Number(parsed.bubblesPopped) || 0,
