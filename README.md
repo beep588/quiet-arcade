@@ -1,10 +1,10 @@
 # Quiet Arcade
 
-A calm, lightweight, single-page **Bored Button**, built-in **Pocket Fidget Toys**, and curated directory of **904 free browser games and interactive web toys**. Built with pure HTML, CSS, and vanilla JavaScript — no frameworks, no external trackers, and no autoplay media.
+A calm, lightweight, single-page **Bored Button**, built-in **Pocket Fidget Toys**, and curated directory of **905 free browser games and interactive web toys**. Built with pure HTML, CSS, and vanilla JavaScript — no frameworks, no external trackers, and no autoplay media.
 
 ## Features
 
-- **904 curated, verified free links** across 7 peaceful categories: *Cozy Builders*, *Zen Puzzles*, *Sandboxes & Toys*, *Nature & Space*, *Logic & Word*, *Ambient Audio*, and *Classic Chill*.
+- **905 curated, verified free links** across 7 peaceful categories: *Cozy Builders*, *Zen Puzzles*, *Sandboxes & Toys*, *Nature & Space*, *Logic & Word*, *Ambient Audio*, and *Classic Chill*.
 - **Calm Bored Button & Roulette Picker** (`R` shortcut) — launch an unvisited game immediately or spin the visual slot-machine picker to preview a surprise gem.
 - **Built-in Pocket Fidget Toys** — poppable **Endless Bubble Wrap**, a **4-4-4-4 Breathing Orb**, a toggleable **✨ Firefly Cursor Trail**, and optional **🔊 Soft Synth SFX** (muted by default).
 - **Visited tracking & filters** (`All` / `Unvisited` / `Visited`) with `✓ Visited` badges saved in `localStorage`.

@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Quiet Arcade — Curated Directory of 904 Free Calm Browser Games & Toys
+   Quiet Arcade — Curated Directory of 905 Free Calm Browser Games & Toys
    Edit the GAMES array below to easily add, update, or remove entries.
    ========================================================================== */
 
@@ -499,6 +499,12 @@ const GAMES = [
     url: "https://sandboxels.r74n.com/",
     category: "Sandboxes & Toys",
     description: "Open-source falling-sand playground with hundreds of peaceful natural and chemical elements.",
+  },
+  {
+    title: "The Powder Toy (WebAssembly)",
+    url: "https://powdertoy.co.uk/Wasm.html",
+    category: "Sandboxes & Toys",
+    description: "The legendary open-source falling-sand physics sandbox simulating pressure, heat, electricity, and chemistry right in your browser.",
   },
   {
     title: "Bomomo",
